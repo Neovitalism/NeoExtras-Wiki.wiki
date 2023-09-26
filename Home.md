@@ -2,20 +2,18 @@
 
 All features are broken down on their respective page, found below or in the sidebar.
 
-**Features:**  
-
-Battlesim  
-Boosters  
-Broadcasts  
-Commands and Permissions  
-Miscellaneous Features  
-Pokémon Tracker  
-Spec Protect  
-Shrine Fee  
-Texture Spawning  
+**Features:**
+* Battlesim  
+* Boosters  
+* Broadcasts  
+* Commands and Permissions  
+* Miscellaneous Features  
+* Pokémon Tracker  
+* Spec Protect  
+* Shrine Fee  
+* Texture Spawning  
 
 **Extra Bits:**  
-
-Developer API  
-Force Replacements  
-Time Input
+* Developer API  
+* Force Replacements  
+* Time Input
