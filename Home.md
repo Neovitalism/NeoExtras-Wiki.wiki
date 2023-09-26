@@ -13,7 +13,7 @@ Shrine Fee
 Texture Spawning
 Tracker  
 
-**Extra Bits:**
-Developer API
-Force Replacements
+**Extra Bits:**  
+Developer API  
+Force Replacements  
 Time Input
