@@ -13,7 +13,7 @@ All features are broken down on their respective page, found below or in the sid
 * [Texture Spawning](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Texture-Spawning)
 
 **Extra Bits:**  
-* Commands and Permissions(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions)
-* Developer API(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Developer-API)
-* Force Replacements(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Force-Replacements)
-* Time Input(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input)
+* [Commands and Permissions](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions)
+* [Developer API](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Developer-API)
+* [Force Replacements](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Force-Replacements)
+* [Time Input](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input)
