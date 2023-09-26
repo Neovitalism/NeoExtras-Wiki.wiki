@@ -3,17 +3,17 @@
 All features are broken down on their respective page, found below or in the sidebar.
 
 **Features:**
-* Battlesim  
-* Boosters  
-* Broadcasts  
-* Miscellaneous Features  
-* Pokémon Tracker  
-* Spec Protect  
-* Shrine Fee  
-* Texture Spawning  
+* [Battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim)
+* [Boosters](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Boosters)
+* [Broadcasts](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts)
+* [Miscellaneous Features](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features)
+* [Pokémon Tracker](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Pokémon-Tracker)
+* [Spec Protect](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Spec-Protect)
+* [Shrine Fee](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Shrine-Fee)
+* [Texture Spawning](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Texture-Spawning)
 
 **Extra Bits:**  
-* Commands and Permissions  
-* Developer API  
-* Force Replacements  
-* Time Input
+* Commands and Permissions(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions)
+* Developer API(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Developer-API)
+* Force Replacements(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Force-Replacements)
+* Time Input(https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input)
