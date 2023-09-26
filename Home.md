@@ -2,7 +2,7 @@
 
 All features are broken down on their respective page, found below or in the sidebar.
 
-**Pages:**  
+**Features:**  
 Battlesim  
 Boosters  
 Broadcasts  
