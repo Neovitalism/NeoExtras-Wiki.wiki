@@ -8,10 +8,10 @@ Boosters
 Broadcasts  
 Commands and Permissions  
 Miscellaneous Features  
+Pokémon Tracker  
 Spec Protect  
 Shrine Fee  
 Texture Spawning  
-Tracker  
 
 ### **Extra Bits:**  
 Developer API  
