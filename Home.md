@@ -2,7 +2,7 @@
 
 All features are broken down on their respective page, found below or in the sidebar.
 
-**Features:**  
+### **Features:**  
 Battlesim  
 Boosters  
 Broadcasts  
@@ -13,7 +13,7 @@ Shrine Fee
 Texture Spawning
 Tracker  
 
-**Extra Bits:**  
+### **Extra Bits:**  
 Developer API  
 Force Replacements  
 Time Input
