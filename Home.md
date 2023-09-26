@@ -8,5 +8,7 @@ Boosters
 Broadcasts  
 Commands and Permissions  
 Miscellaneous  
-Spec Protect
-Tracker
+Spec Protect  
+Shrine Fee  
+Texture Spawning
+Tracker  
