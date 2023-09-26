@@ -7,8 +7,13 @@ Battlesim
 Boosters  
 Broadcasts  
 Commands and Permissions  
-Miscellaneous  
+Miscellaneous Features  
 Spec Protect  
 Shrine Fee  
 Texture Spawning
 Tracker  
+
+**Extra Bits:**
+Developer API
+Force Replacements
+Time Input
