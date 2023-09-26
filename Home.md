@@ -6,7 +6,6 @@ All features are broken down on their respective page, found below or in the sid
 * Battlesim  
 * Boosters  
 * Broadcasts  
-* Commands and Permissions  
 * Miscellaneous Features  
 * Pokémon Tracker  
 * Spec Protect  
@@ -14,6 +13,7 @@ All features are broken down on their respective page, found below or in the sid
 * Texture Spawning  
 
 **Extra Bits:**  
+* Commands and Permissions  
 * Developer API  
 * Force Replacements  
 * Time Input
