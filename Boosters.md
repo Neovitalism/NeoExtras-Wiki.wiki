@@ -128,7 +128,7 @@ Catch boosters change the chances of catching a Pokémon based on your total cal
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `catch-charm-multiplier` | The catch boost that catching charm provides to the catch rate. This is not normal function, but I decided to add the option. | [Double] | 2.0 |
+| `catch-charm-multiplier` | The catch boost that catching charm provides to the catch rate. This is not normal function, but I decided to add the option. | [Double] | 1.0 |
 | `affects-raids` | Whether or not the catch booster affects raid catch rates. | true/false | true |
 
 **Extra Placeholders:**
