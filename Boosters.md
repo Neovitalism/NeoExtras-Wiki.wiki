@@ -9,9 +9,9 @@ Fun Fact: There is no default config for boosters, or their lang file. All confi
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
 | `enabled` | Whether or not the booster is enabled, and calculations are handled by NeoExtras. | true, false | true |
-| `stack-type` | How boosters of the same type work with each other. | [StackType](#StackTypes) | "NONE" |
-| `global-personal-stack-type` | How global and personal boosters stack with each other. | [ExtraStackType](#ExtraStackTypes) | "MULTIPLY" |
-| `permanent-temporary-stack-type` | How permanent and temporary boosters stack together. | [ExtraStackType](#ExtraStackTypes) | "MULTIPLY" |
+| `stack-type` | How boosters of the same type work with each other. | [StackType](#Stack-Types) | "NONE" |
+| `global-personal-stack-type` | How global and personal boosters stack with each other. | [ExtraStackType](#Extra-Stack-Types) | "MULTIPLY" |
+| `permanent-temporary-stack-type` | How permanent and temporary boosters stack together. | [ExtraStackType](#Extra-Stack-Types) | "MULTIPLY" |
 | `permanent-world-boosters` | Permanent world boosts by world name. | | When the config is generated, this section populates with all worlds set to a 1.0 boost. |
 | `max-world-boost` | The highest boost a world boost can achieve. | [Integer] | 1000.0 |
 | `max-global-boost` | The highest boost a global boost can achieve. | [Integer] | 1000.0 |
@@ -21,7 +21,7 @@ Player boosts are not capped by config, but instead capped via the meta permissi
 
 ***
 
-# StackTypes
+# Stack Types
 | StackType | Description |
 |-|-|
 | "TIME" | Adds the time of similar multipliers (doesn't allow different booster values). |
@@ -34,7 +34,7 @@ Player boosts are not capped by config, but instead capped via the meta permissi
 | "PRIORITIZED-QUEUE" | Pauses the timer on lower boosters for the higher boosters, and then restarts the timer when the higher booster ends. |
 | "NONE" | Does not stack any boosters in any way, and instead does not allow boosters to be used while another is running. |
 
-## ExtraStackTypes
+## Extra Stack Types
 | ExtraStackType | Desctription |
 |-|-|
 | "ADD" | Adds the values together. |
