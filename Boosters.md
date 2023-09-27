@@ -169,7 +169,7 @@ Experience boosters multiply the amount of experience gained in a battle by the 
 **Extra Placeholders:**
 | Placeholder | Description | Requires Player |
 |-|-|-|
-| `%neoextras_booster_experience_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the catching charm active. | true |
+| `%neoextras_booster_experience_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the exp charm active. | true |
 | `%neoextras_booster_experience_player_has_charm%` | Whether or not the player has the exp charm active, in true/false notation. | true |
 
 ### Hidden Ability Booster
@@ -197,11 +197,57 @@ Hidden ability boosters boost the chance that spawns assigned to the player are 
 ### IV Booster
 ID: `iv`
 
+IV boosters multiply a set amount of random IVs by the player's total boost.
+
+**Extra Settings:**
+| Setting | Description | Possible Values | Default |
+|-|-|-|-|
+| `ivs-to-manipulate` | The amount of random IVs to manipulate on a Pokémon. | 1/2/3/4/5/6 | 6 |
+| `affects-legendaries` | Whether or not legendary Pokémon are affected by the IV booster. | true/false | true |
+| `affects-summons` | Whether or not summoned Pokémon are affected by the IV booster. | true/false | true |
+| `affects-eggs` | Whether or not egg IVs are manipulated when the daycare timer has completed. | true/false | true |
+
 ### Legendary Booster
 ID: `legendary`
 
+Legendary boosters function a lot differently from the other boosters, in the sense that global, worldly, and player boosters all do different things. Global boosters directly multiply the base legendary chance that a legendary spawn succeeds by the global booster. This altered value is visible in the Pixelmon command "/checkspawns legendary". If the spawn succeeds, then NeoExtras proceeds to take over the player choice. Firstly, each world is weighted by taking every player in the world, adding all of their player boosts together, then multiplying that by the worldly booster. After a world is randomly chosen based on those weights, all players in that world are weighted by their player boost directly, and a random player is chosen based on those weights. When [AFK spawn disabling]() "all-spawns", "pokemon", or "legendaries" is on, AFK players are not counted in the world or player calculation at all.
+
+**Extra Settings:**
+The default setting "global-personal-stack-type" is removed, as the combined value goes unused.
+| Setting | Description | Possible Values | Default |
+|-|-|-|-|
+| `legendary-chance` | The base chance that a legendary spawn occurs. | [Double] | The default value is grabbed from Pixelmon's spawning.yml config the first time that NeoExtras is loaded. I do this for convenience, to be all in one place. |
+
+**Extra Placeholders:**
+The placeholders `%neoextras_booster_legendary_player_multiplier%` and `%neoextras_booster_legendary_player_multiplier_percent%` are removed as the value goes unused.
+
 ### Shiny Booster
 ID: `shiny`
+
+Shiny boosters manipulate the chance that spawns assigned to the player are shiny.
+
+**Extra Settings:**
+| Setting | Description | Possible Values | Default |
+|-|-|-|-|
+| `shiny-rate` | The base rate in which Pokémon are shiny. | [Double] | The default value is grabbed from Pixelmon's spawning.yml config the first time that NeoExtras is loaded. I do this for convenience, to be all in one place. |
+| `shiny-charm-multiplier` | The shiny boost that shiny charm provides. | [Double] | 2.0 |
+| `masuda-method-multiplier` | The shiny boost that using 2 Pokémon with different OTs when breeding provides. | [Double] | 2.0 |
+| `weak-lure-multiplier` | The shiny boost that weak shiny lures provide. | [Double] | 1.22 |
+| `strong-lure-multiplier` | The shiny boost that strong shiny lures provide. | [Double] | 1.73 |
+| `affects-legendaries` | Whether or not legendary Pokémon are affected by the shiny booster. | true/false | true |
+| `affects-summons` | Whether or not summoned Pokémon are affected by the shiny booster. | true/false | true |
+| `affects-eggs` | Whether or not eggs are affected by the shiny booster when the daycare timer has completed. If this value is true, this fixes the Pixelmon bug in which shiny Pokémon are visible in the preview Pokémon screen in the daycare. | true/false | true |
+| `shiny-patching` | A list in which alternate shiny palettes can be defined to make sure Pokémon get the correct shiny palette. | A list of alternate shiny palettes, formatted as "[paletteName]:[shinyPaletteName]" | "paletteName": "shinyPaletteName" |
+
+**Extra Placeholders:**
+| Placeholder | Description | Requires Player |
+|-|-|-|
+| `%neoextras_booster_shiny_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the shiny charm active. | true |
+| `%neoextras_booster_shiny_player_lure_boost%` | The value of the player's lure boost from the config. Returns "1" if the player does not have a shiny lure. | true |
+| `%neoextras_booster_shiny_player_has_charm%` | Whether or not the player has the shiny charm active, in true/false notation. | true |
+| `%neoextras_booster_shiny_player_has_lure%` | Whether or not the player has a shiny lure active, in true/false notation. | true |
+| `%neoextras_booster_shiny_player_rate%` | The player's calculated shiny rate. | true |
+| `%neoextras_booster_shiny_player_roll%` | Rolls the chance that a Pokémon is shiny, in true/false notation. | true |
 
 ***
 
