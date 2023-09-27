@@ -3,4 +3,6 @@ Boosters do exactly as their name implies; they boost rates, chances, or values.
 
 Fun Fact: There is no default config for boosters, or their lang file. All configs to do with boosters are done programmatically.
 
-Coming Soon! Check back later.
+
+
+This wiki is in progress, it may not have everything you're looking for.
