@@ -1,7 +1,7 @@
 ***
 
 # Overview
-Boosters do exactly as their name implies; they boost rates, chances, or values. Boosters typically follow the default config settings, which are all explained below. There are currently 7 built-in boosters by default: [catch](#catch-booster), [eggsteps](#egg-steps-booster), [experience](#experience-booster), [hiddenability](#hidden-ability-booster), [iv](#iv-booster), [legendary](#legendary-booster), and [shiny](#shiny-booster). Each booster is further explained in it's corresponding section, found by clicking on the name in the previous sentence. Active boosters are saved to reboot across reboots to `/plugins/NeoExtras/data/active-boosts.yml`. To see how to start, stop, and list boosts, click [here](). More boosters can be added through the API, found [here]().
+Boosters do exactly as their name implies; they boost rates, chances, or values. Boosters typically follow the default config settings, which are all explained below. There are currently 7 built-in boosters by default: [catch](#catch-booster), [eggsteps](#egg-steps-booster), [experience](#experience-booster), [hiddenability](#hidden-ability-booster), [iv](#iv-booster), [legendary](#legendary-booster), and [shiny](#shiny-booster). Each booster is further explained in it's corresponding section, found by clicking on the name in the previous sentence. Active boosters are saved to reboot across reboots to `/plugins/NeoExtras/data/active-boosts.yml`. To see how to start, stop, and list boosts, click [here](). More boosters can be added through the API, found [here](#Commands-And-Permissions).
 
 Fun Fact: There is no default config for boosters, or their lang file. All configs to do with boosters are done programmatically.
 
