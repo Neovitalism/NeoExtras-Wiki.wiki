@@ -173,12 +173,35 @@ Experience boosters multiply the amount of experience gained in a battle by the 
 | `%neoextras_booster_experience_player_has_charm%` | Whether or not the player has the exp charm active, in true/false notation. | true |
 
 ### Hidden Ability Booster
+ID: `hidden-ability`
+
+Hidden ability boosters boost the chance that spawns assigned to the player are hidden ability.
+
+**Extra Settings:**
+| Setting | Description | Possible Values | Default |
+|-|-|-|-|
+| `hidden-ability-rate` | The base rate in which Pokémon are hidden ability. | [Double] | The default value is grabbed from Pixelmon's spawning.yml config the first time that NeoExtras is loaded. I do this for convenience, to be all in one place. |
+| `weak-lure-multiplier` | The hidden ability boost that weak hidden ability lures provide. | [Double] | 1.22 |
+| `strong-lure-multiplier` | The hidden ability boost that strong hidden ability lures provide. | [Double] | 1.73 |
+| `affects-legendaries` | Whether or not legendary Pokémon are affected by the hidden ability booster. | true/false | true |
+| `affects-summons` | Whether or not summoned Pokémon are affected by the hidden ability booster. | true/false | true |
+
+**Extra Placeholders:**
+| Placeholder | Description | Requires Player |
+|-|-|-|
+| `%neoextras_booster_hidden-ability_player_lure_boost%` | The value of the player's lure boost from the config. Returns "1" if the player does not have a hidden ability lure. | true |
+| `%neoextras_booster_hidden-ability_player_has_lure%` | Whether or not the player has a hidden ability lure active, in true/false notation. | true |
+| `%neoextras_booster_hidden-ability_player_rate%` | The player's calculated hidden ability rate. | true |
+| `%neoextras_booster_hidden-ability_player_roll%` | Rolls the chance that a Pokémon is hidden ability, in true/false notation. | true |
 
 ### IV Booster
+ID: `iv`
 
 ### Legendary Booster
+ID: `legendary`
 
 ### Shiny Booster
+ID: `shiny`
 
 ***
 
