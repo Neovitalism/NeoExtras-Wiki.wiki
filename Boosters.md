@@ -157,12 +157,12 @@ The egg steps booster completely changes how Pixelmon calculates egg steps for t
 ### Experience Booster
 ID: `experience`
 
-Experience boosters multiply the amount of experience gained in a battle by the player's total multiplier.
+Experience boosters multiply the amount of experience gained by the player's total multiplier.
 
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `exp-charm-multiplier` | The experience boost that exp charm provides. | [Double] | 2.0 |
+| `exp-charm-multiplier` | The experience boost that the exp charm provides. | [Double] | 2.0 |
 | `affects-candies` | Whether or not the experience booster affects experience gained by candies. | true/false | false |
 | `affects-curries` | Whether or not the experience booster affects experience gained by curries. | true/false | false |
 
@@ -210,15 +210,15 @@ IV boosters multiply a set amount of random IVs by the player's total boost.
 ### Legendary Booster
 ID: `legendary`
 
-Legendary boosters function a lot differently from the other boosters, in the sense that global, worldly, and player boosters all do different things. Global boosters directly multiply the base legendary chance that a legendary spawn succeeds by the global booster. This altered value is visible in the Pixelmon command "/checkspawns legendary". If the spawn succeeds, then NeoExtras proceeds to take over the player choice. Firstly, each world is weighted by taking every player in the world, adding all of their player boosts together, then multiplying that by the worldly booster. After a world is randomly chosen based on those weights, all players in that world are weighted by their player boost directly, and a random player is chosen based on those weights. When [AFK spawn disabling]() "all-spawns", "pokemon", or "legendaries" is on, AFK players are not counted in the world or player calculation at all.
+Legendary boosters function a lot differently from the other boosters in the sense that global, worldly, and player boosters all do different things. Global boosters directly multiply the base legendary chance that a legendary spawn succeeds by the global booster. This altered value is visible in the Pixelmon command "/checkspawns legendary". If the spawn succeeds, then NeoExtras proceeds to take over the player choice. Firstly, each world is weighted by taking every player in the world, adding all of their player boosts together, then multiplying that by the worldly booster. After a world is randomly chosen based on those weights, all players in that world are weighted by their player boost directly, and a random player is chosen based on those weights. When [AFK spawn disabling]() "all-spawns", "pokemon", or "legendaries" is on, AFK players are not counted in the world or player calculation at all.
 
-**Extra Settings:**
+**Extra Settings:**  
 The default setting "global-personal-stack-type" is removed, as the combined value goes unused.
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
 | `legendary-chance` | The base chance that a legendary spawn occurs. | [Double] | The default value is grabbed from Pixelmon's spawning.yml config the first time that NeoExtras is loaded. I do this for convenience, to be all in one place. |
 
-**Extra Placeholders:**
+**Extra Placeholders:**  
 The placeholders `%neoextras_booster_legendary_player_multiplier%` and `%neoextras_booster_legendary_player_multiplier_percent%` are removed as the value goes unused.
 
 ### Shiny Booster
@@ -230,7 +230,7 @@ Shiny boosters manipulate the chance that spawns assigned to the player are shin
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
 | `shiny-rate` | The base rate in which Pokémon are shiny. | [Double] | The default value is grabbed from Pixelmon's spawning.yml config the first time that NeoExtras is loaded. I do this for convenience, to be all in one place. |
-| `shiny-charm-multiplier` | The shiny boost that shiny charm provides. | [Double] | 2.0 |
+| `shiny-charm-multiplier` | The shiny boost that the shiny charm provides. | [Double] | 2.0 |
 | `masuda-method-multiplier` | The shiny boost that using 2 Pokémon with different OTs when breeding provides. | [Double] | 2.0 |
 | `weak-lure-multiplier` | The shiny boost that weak shiny lures provide. | [Double] | 1.22 |
 | `strong-lure-multiplier` | The shiny boost that strong shiny lures provide. | [Double] | 1.73 |
