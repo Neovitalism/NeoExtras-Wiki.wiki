@@ -17,9 +17,9 @@ The settings found present in nearly every booster. Some boosters may have extra
 | `stack-type` | How boosters of the same type work with each other. | [StackType](#Stack-Types) | "NONE" |
 | `global-personal-stack-type` | How global and personal boosters stack with each other. | [ExtraStackType](#Extra-Stack-Types) | "MULTIPLY" |
 | `permanent-temporary-stack-type` | How permanent and temporary boosters stack together. | [ExtraStackType](#Extra-Stack-Types) | "MULTIPLY" |
-| `permanent-world-boosters` | Permanent world boosts by world name. | | When the config is generated, this section populates with all worlds set to a 1.0 boost. |
-| `max-world-boost` | The highest boost a world boost can achieve. | [Integer] | 1000.0 |
-| `max-global-boost` | The highest boost a global boost can achieve. | [Integer] | 1000.0 |
+| `permanent-world-boosters` | Permanent world boosts by world name. | A list of worlds, formatted as [WorldName]:[Double] | When the config is generated, this section populates with all worlds set to a 1.0 boost. |
+| `max-world-boost` | The highest boost a world boost can achieve. | [Double] | 1000.0 |
+| `max-global-boost` | The highest boost a global boost can achieve. | [Double] | 1000.0 |
 
 Permanent player boosts are given via the meta permission `neoextras.booster.[Booster]`.  
 Player boosts are not capped by config, but instead capped via the meta permission `neoextras.booster.[Booster].maxboost`.
@@ -128,7 +128,7 @@ Catch boosters change the chances of catching a Pokémon based on your total cal
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `catch-charm-multiplier` | The catch boost that catching charm provides to the catch rate. This is not normal function, but I decided to add the option. | [Integer] | 1 |
+| `catch-charm-multiplier` | The catch boost that catching charm provides to the catch rate. This is not normal function, but I decided to add the option. | [Double] | 2.0 |
 | `affects-raids` | Whether or not the catch booster affects raid catch rates. | true/false | true |
 
 **Extra Placeholders:**
@@ -145,7 +145,7 @@ The egg steps booster completely changes how Pixelmon calculates egg steps for t
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `ability-booster` | The boost that having a Pokémon with a boosted ability provides. | [Integer] | 1 |
+| `ability-booster` | The boost that having a Pokémon with a boosted ability provides. | [Double] | 2.0 |
 | `boosted-abilities` | A list of abilities that boost egg steps. This was added so people can add custom abilities that boost egg steps. | A list of boosted abilities | FlameBody, MagmaArmor, SteamEngine |
 
 **Extra Placeholders:**
@@ -162,7 +162,7 @@ Experience boosters multiply the amount of experience gained in a battle by the 
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `exp-charm-multiplier` | The experience boost that exp charm provides. | [Integer] | 1 |
+| `exp-charm-multiplier` | The experience boost that exp charm provides. | [Double] | 2.0 |
 | `affects-candies` | Whether or not the experience booster affects experience gained by candies. | true/false | false |
 | `affects-curries` | Whether or not the experience booster affects experience gained by curries. | true/false | false |
 
