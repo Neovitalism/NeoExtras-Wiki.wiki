@@ -6,6 +6,9 @@ Fun Fact: There is no default config for boosters, or their lang file. All confi
 ***
 
 # General Settings
+
+The settings found present in nearly every booster. Some boosters may have extra settings. See the respective booster category for settings not found here.
+
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
 | `enabled` | Whether or not the booster is enabled, and calculations are handled by NeoExtras. | true, false | true |
