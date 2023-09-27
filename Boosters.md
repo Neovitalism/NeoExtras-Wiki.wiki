@@ -49,73 +49,73 @@ Player boosts are not capped by config, but instead capped via the meta permissi
 
 # General Placeholders
 
-The placeholders added by nearly every booster if PlaceholderAPI is installed. These placeholders can also be found in tab-complete when typing `/papi parse me %neoextras_booster_`. Boosters may add extra placeholders, found in their respective booster category. [booster] is the ID of the booster.
+The placeholders added by nearly every booster if PlaceholderAPI is installed. These placeholders can also be found in tab-complete when typing `/papi parse me %neoextras_booster_` in-game. Boosters may add extra placeholders, found in their respective booster category. [booster] is the ID of the booster.
 
 ### Player Placeholders
 | Placeholder | Description | Requires Player |
 |-|-|-|
-| `%neoextras_booster_[booster]_player_temp%` | | yes |
-| `%neoextras_booster_[booster]_player_temp_percent%` | | yes |
-| `%neoextras_booster_[booster]_player_perm%` | | yes |
-| `%neoextras_booster_[booster]_player_perm_percent%` | | yes |
-| `%neoextras_booster_[booster]_player_total%` | | yes |
-| `%neoextras_booster_[booster]_player_total_percent%` | | yes |
-| `%neoextras_booster_[booster]_player_multiplier%` | | yes |
-| `%neoextras_booster_[booster]_player_multiplier_percent%` | | yes |
-| `%neoextras_booster_[booster]_player_has_temp%` | | yes |
-| `%neoextras_booster_[booster]_player_has_perm%` | | yes |
-| `%neoextras_booster_[booster]_player_max_temp%` | | yes |
-| `%neoextras_booster_[booster]_player_time_left%` | | yes |
-| `%neoextras_booster_[booster]_player_time_left_minutes%` | | yes |
-| `%neoextras_booster_[booster]_player_time_left_minutes_only%` | | yes |
-| `%neoextras_booster_[booster]_player_time_left_seconds%` | | yes |
-| `%neoextras_booster_[booster]_player_time_left_formatted%` | | yes |
+| `%neoextras_booster_[booster]_player_temp%` | The player's active temporary boost. | yes |
+| `%neoextras_booster_[booster]_player_temp_percent%` | The player's active temporary boost, as a percent. | yes |
+| `%neoextras_booster_[booster]_player_perm%` | The player's permanent boost. | yes |
+| `%neoextras_booster_[booster]_player_perm_percent%` | The player's permanent boost, as a percent. | yes |
+| `%neoextras_booster_[booster]_player_total%` | The player's temporary and permanent boost together. | yes |
+| `%neoextras_booster_[booster]_player_total_percent%` | The player's temporary and permanent boost together, as a percent. | yes |
+| `%neoextras_booster_[booster]_player_multiplier%` | The player's total calculated boost from global, worldly, and player boosts. | yes |
+| `%neoextras_booster_[booster]_player_multiplier_percent%` | The player's total calculated boost from global, worldly, and player boosts, as a percent. | yes |
+| `%neoextras_booster_[booster]_player_has_temp%` | Whether or not the player's current temporary boost is equal to 1 in true/false notation. | yes |
+| `%neoextras_booster_[booster]_player_has_perm%` | Whether or not the player's current permanent boost is equal to 1 in true/false notation. | yes |
+| `%neoextras_booster_[booster]_player_max_temp%` | The maximum boost the player can have, determined by their meta permission. | yes |
+| `%neoextras_booster_[booster]_player_time_left%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_player_time_left_minutes%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_player_time_left_minutes_only%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_player_time_left_seconds%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_player_time_left_formatted%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | yes |
 
 ### World Placeholders
 World placeholders are also typically added by every booster, and are generated for every world. [world] is the name of the world you'd like to parse as.
 | Placeholder | Description | Requires Player |
 |-|-|-|
-| `%neoextras_booster_[booster]_world_temp%` | | yes |
-| `%neoextras_booster_[booster]_world_temp_percent%` | | yes |
-| `%neoextras_booster_[booster]_world_perm%` | | yes |
-| `%neoextras_booster_[booster]_world_perm_percent%` | | yes |
-| `%neoextras_booster_[booster]_world_total%` | | yes |
-| `%neoextras_booster_[booster]_world_total_percent%` | | yes |
-| `%neoextras_booster_[booster]_world_has_temp%` | | yes |
-| `%neoextras_booster_[booster]_world_has_perm%` | | yes |
-| `%neoextras_booster_[booster]_world_max_temp%` | | no |
-| `%neoextras_booster_[booster]_world_time_left%` | | yes |
-| `%neoextras_booster_[booster]_world_time_left_minutes%` | | yes |
-| `%neoextras_booster_[booster]_world_time_left_minutes_only%` | | yes |
-| `%neoextras_booster_[booster]_world_time_left_seconds%` | | yes |
-| `%neoextras_booster_[booster]_world_time_left_formatted%` | | yes |
-| `%neoextras_booster_[booster]_world_[world]_temp%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_temp_percent%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_perm%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_perm_percent%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_total%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_total_percent%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_has_temp%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_has_perm%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_time_left%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_time_left_minutes%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_time_left_minutes_only%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_time_left_seconds%` | | no |
-| `%neoextras_booster_[booster]_world_[world]_time_left_formatted%` | | no |
+| `%neoextras_booster_[booster]_world_temp%` | The world that the player is in's active temporary boost. | yes |
+| `%neoextras_booster_[booster]_world_temp_percent%` | The world that the player is in's active temporary boost, as a percent. | yes |
+| `%neoextras_booster_[booster]_world_perm%` | The world that the player is in's permanent boost. | yes |
+| `%neoextras_booster_[booster]_world_perm_percent%` | The world that the player is in's permanent boost, as a percent. | yes |
+| `%neoextras_booster_[booster]_world_total%` | The world that the player is in's temporary and permanent boost together. | yes |
+| `%neoextras_booster_[booster]_world_total_percent%` | The world that the player is in's temporary and permanent boost together, as a percent. | yes |
+| `%neoextras_booster_[booster]_world_has_temp%` | Whether or not the world that the player is in's current temporary boost is equal to 1 in true/false notation. | yes |
+| `%neoextras_booster_[booster]_world_has_perm%` | Whether or not the world that the player is in's current permanent boost is equal to 1 in true/false notation. | yes |
+| `%neoextras_booster_[booster]_world_max_temp%` | The value of maximum-world-boost from the config. | no |
+| `%neoextras_booster_[booster]_world_time_left%` | The time left on the world that the player is in's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_world_time_left_minutes%` | The time left on the world that the player is in's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_world_time_left_minutes_only%` | The time left on the world that the player is in's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_world_time_left_seconds%` | The time left on the world that the player is in's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_world_time_left_formatted%` | The time left on the world that the player is in's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | yes |
+| `%neoextras_booster_[booster]_world_[world]_temp%` | The target world's active temporary boost. | no |
+| `%neoextras_booster_[booster]_world_[world]_temp_percent%` | The target world's active temporary boost, as a percent. | no |
+| `%neoextras_booster_[booster]_world_[world]_perm%` | The target world's permanent boost. | no |
+| `%neoextras_booster_[booster]_world_[world]_perm_percent%` | The target world's permanent boost, as a percent. | no |
+| `%neoextras_booster_[booster]_world_[world]_total%` | The target world's temporary and permanent boost together. | no |
+| `%neoextras_booster_[booster]_world_[world]_total_percent%` | The target world's temporary and permanent boost together, as a percent. | no |
+| `%neoextras_booster_[booster]_world_[world]_has_temp%` | Whether or not the target world's current temporary boost is equal to 1 in true/false notation. | no |
+| `%neoextras_booster_[booster]_world_[world]_has_perm%` | Whether or not the target world's current permanent boost is equal to 1 in true/false notation. | no |
+| `%neoextras_booster_[booster]_world_[world]_max_temp%` | The value of maximum-world-boost from the config. | no |
+| `%neoextras_booster_[booster]_world_[world]_time_left%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_time_left_minutes%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_time_left_minutes_only%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_time_left_seconds%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_time_left_formatted%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | no |
 
 ### Global Placeholders
 | Placeholder | Description | Requires Player |
 |-|-|-|
-| `%neoextras_booster_[booster]_global_temp%` | | no |
-| `%neoextras_booster_[booster]_global_temp_percent%` | | no |
-| `%neoextras_booster_[booster]_global_has_temp%` | | no |
-| `%neoextras_booster_[booster]_global_max_temp%` | | no |
-| `%neoextras_booster_[booster]_global_time_left%` | | no |
-| `%neoextras_booster_[booster]_global_time_left_minutes%` | | no |
-| `%neoextras_booster_[booster]_global_time_left_minutes_only%` | | no |
-| `%neoextras_booster_[booster]_global_time_left_seconds%` | | no |
-| `%neoextras_booster_[booster]_global_time_left_formatted%` | | no |
-
+| `%neoextras_booster_[booster]_global_temp%` | The active global boost. | no |
+| `%neoextras_booster_[booster]_global_temp_percent%` | The active global boost, as a percent. | no |
+| `%neoextras_booster_[booster]_global_has_temp%` | Whether or not the current global boost is equal to 1 in true/false notation. | no |
+| `%neoextras_booster_[booster]_global_max_temp%` | The value of maximum-global-boost from the config. | no |
+| `%neoextras_booster_[booster]_global_time_left%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_global_time_left_minutes%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_global_time_left_minutes_only%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_global_time_left_seconds%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_global_time_left_formatted%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | no |
 
 ***
 
