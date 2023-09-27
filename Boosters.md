@@ -128,10 +128,31 @@ Catch boosters change the chances of catching a Pokémon based on your total cal
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `enabled` | Whether or not the booster is enabled, and calculations are handled by NeoExtras. | true, false | true |
-| `stack-type` | How boosters of the same type work with each other. | [StackType](#Stack-Types) | "NONE" |
+| `catch-charm-multiplier` | The catch boost that catching charm provides to the catch rate. This is not normal function, but I decided to add the option. | [Integer] | 1 |
+| `affects-raids` | Whether or not the catch booster affects raid catch rates. | true/false | true |
+
+**Extra Placeholders:**
+| Placeholder | Description | Requires Player |
+|-|-|-|
+| `%neoextras_booster_catch_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the catching charm active. | true |
+| `%neoextras_booster_catch_player_has_charm%` | Whether or not the player has the catching charm active, in true/false notation. | true |
 
 ### Egg Steps Booster
+ID: `eggsteps`
+
+The egg steps booster completely changes how Pixelmon calculates egg steps for the sake of cleaner numbers and more useful boosters. Normally, Pixelmon calculates egg steps like the mainline Pokémon games; when an egg cycle is complete, if the player has an egg hatch boosting ability, then skip an entire egg cycle, unless the egg cycle is 1. NeoExtras changes egg cycles to never skip, and instead just gives extra steps per step. This change is reflected by anything that gets egg steps, like [PixelmonExtension](https://github.com/Neovitalism/PixelmonExtension). The ability booster is still only given once if the player has a boosted ability in their party.
+
+**Extra Settings:**
+| Setting | Description | Possible Values | Default |
+|-|-|-|-|
+| `ability-booster` | The step boost that having a Pokémon with a boosted ability provides. | [Integer] | 1 |
+| `boosted-abilities` | A list of abilities that boost egg steps. This was added so people can add custom abilities that boost egg steps. | A list of boosted abilities | FlameBody, MagmaArmor, SteamEngine |
+
+**Extra Placeholders:**
+| Placeholder | Description | Requires Player |
+|-|-|-|
+| `%neoextras_booster_eggsteps_player_ability_boost%` | The value of the player's ability boost. Returns "1" if the player has no Pokémon in their party with a boosted ability. | true |
+| `%neoextras_booster_eggsteps_player_has_ability%` | Whether or not the player has a Pokémon with a boosted ability in their party, in true/false notation. | true |
 
 ### Experience Booster
 
