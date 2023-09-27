@@ -9,7 +9,7 @@ Fun Fact: There is no default config for boosters, or their lang file. All confi
 
 # General Settings
 
-The settings found present in nearly every booster. Some boosters may have extra settings. See the respective booster category for settings not found here.
+The settings found present in nearly every booster. Some boosters may have extra settings. See the respective booster category for settings not found here. The settings config for each booster is `boosters.yml`.
 
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
