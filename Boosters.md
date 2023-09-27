@@ -145,7 +145,7 @@ The egg steps booster completely changes how Pixelmon calculates egg steps for t
 **Extra Settings:**
 | Setting | Description | Possible Values | Default |
 |-|-|-|-|
-| `ability-booster` | The step boost that having a Pokémon with a boosted ability provides. | [Integer] | 1 |
+| `ability-booster` | The boost that having a Pokémon with a boosted ability provides. | [Integer] | 1 |
 | `boosted-abilities` | A list of abilities that boost egg steps. This was added so people can add custom abilities that boost egg steps. | A list of boosted abilities | FlameBody, MagmaArmor, SteamEngine |
 
 **Extra Placeholders:**
@@ -155,6 +155,22 @@ The egg steps booster completely changes how Pixelmon calculates egg steps for t
 | `%neoextras_booster_eggsteps_player_has_ability%` | Whether or not the player has a Pokémon with a boosted ability in their party, in true/false notation. | true |
 
 ### Experience Booster
+ID: `experience`
+
+Experience boosters multiply the amount of experience gained in a battle by the player's total multiplier.
+
+**Extra Settings:**
+| Setting | Description | Possible Values | Default |
+|-|-|-|-|
+| `exp-charm-multiplier` | The experience boost that exp charm provides. | [Integer] | 1 |
+| `affects-candies` | Whether or not the experience booster affects experience gained by candies. | true/false | false |
+| `affects-curries` | Whether or not the experience booster affects experience gained by curries. | true/false | false |
+
+**Extra Placeholders:**
+| Placeholder | Description | Requires Player |
+|-|-|-|
+| `%neoextras_booster_experience_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the catching charm active. | true |
+| `%neoextras_booster_experience_player_has_charm%` | Whether or not the player has the exp charm active, in true/false notation. | true |
 
 ### Hidden Ability Booster
 
