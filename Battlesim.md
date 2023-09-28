@@ -18,7 +18,7 @@ These are settings that are provided to both virtual trainer battles and wild ba
 | `cannot-battle-message` | The message sent to the player if they do not have the `can-battle-permission`. | | |
 | `rules` | The rules that pertain to the battle. | [Rules Section](#Battle-Rules) | |
 
-## Batle Rules
+## Battle Rules
 
 
 ***
