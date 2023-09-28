@@ -295,5 +295,3 @@ These are the placeholders available in booster messages.
 Most world and global keys have a discord message by default. All placeholders above are available in discord messages. Personal messages do not have a discord option. Discord messages are better explained [here]().
 
 ***
-
-**This wiki is in progress, it may not have everything you're looking for.**
