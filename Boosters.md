@@ -251,4 +251,49 @@ Shiny boosters manipulate the chance that spawns assigned to the player are shin
 
 ***
 
+# Lang
+
+Lang for boosters is completely done programmatically for every booster. Some messages go unused during certain [Stack Types](#Stack-Types).
+
+Each section comes with the 3 types, "personal", "world", and "global", used for their corresponding targets in booster messages. Personal messages are only sent to the player, while world and global messages are sent to everyone.
+
+### Basic Keys
+There are 5 basic keys in total, anything not in this group attempts to be parsed as a time key.
+| Key | Description | Used In |
+|-|-|-|
+| "start" | The message sent when the booster starts. In some stack types, such as `QUEUE`, this may not occur instantly. If "priority-takeover" is fired, then "start" will not. | ALL |
+| "time-added" | The message sent when time has been added to a booster. | `TIME` `TIME-QUEUE` `PRIORITIZED-TIME` `PRIORITIZED-QUEUE` |
+| "queue-added" | The message sent when a booster is added to the queue. | `QUEUE` `TIME-QUEUE` `PRIORITIZED-QUEUE` |
+| "priority-takeover" | The message sent when a booster stronger than the active one is activated. | `PRIORITIZED` `PRIORITIZED-TIME` `PRIORITIZED-QUEUE` |
+| "expire" | The message sent when a booster expires. | ALL |
+
+### Time Keys
+There are 6 time keys by default, "5-minutes", "1-minute", "5-seconds", "3-seconds", "2-seconds", and "1-second". The times given pertain to the amount of time left on the booster, and are sent when the booster reaches that amount of time left. Boosters will only use time keys that are at least 1 second in front of the time given to the booster. For example, a "5m" booster would not fire the "5-minutes" message, but a "5m1s" would.
+
+You can create an infinite amount of time keys. Time keys should formatted as such: a number, a dash, then a time identifier. Time identifiers are "hours", "minutes", and "seconds". The last "s" is optional in each time identifier, and only possible because I didn't like staring at "5-minute" as a time key. If you really want to, putting "5-minute" is still read correctly.
+
+### Lang Placeholders
+These are the placeholders available in booster messages.
+
+| Placeholder | Description | Available In |
+|-|-|-|
+| `{multiplier}` | The value of the boost. | ALL |
+| `{multiplier-percent}` | The value of the boost, as a percent. | ALL |
+| `{world}` | The name of the world the boost happened for. | World Messages |
+| `{time}` | The time left on the booster with smart formatting. | ALL |
+| `{cause}` | The cause of the booster that's been appended onto the command. If no cause is given, then this replaces with the command sender's name. | ALL |
+| `{time-cause}` | The {cause} of adding time to the boost. | "time-added" |
+| `{time-added}` | The amount of time added to the boost. | "time-added" |
+| `{multiplier-other}` | The {multiplier} of the booster that's been overtaken. | "priority-takeover" |
+| `{multiplier-percent-other}` | The {multiplier-percent} of the booster that's been overtaken. | "priority-takeover" |
+| `{time-other}` | The {time} of the booster that's been overtaken. | "priority-takeover" |
+| `{cause-other}` | The {cause} of the booster that's been overtaken. | "priority-takeover" |
+| `{n}` | Changes to either an empty space or n based on whether a vowel is after a space. | ALL |
+| `{s}` | Changes to either `'s` or `'` based on the letter before being an s or not. | ALL |
+
+### Discord Messages
+Most world and global keys have a discord message by default. All placeholders above are available in discord messages. Personal messages do not have a discord option. Discord messages are better explained [here]().
+
+***
+
 **This wiki is in progress, it may not have everything you're looking for.**
