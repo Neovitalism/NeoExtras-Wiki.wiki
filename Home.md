@@ -15,5 +15,6 @@ All features are broken down on their respective page, found below or in the sid
 **Extra Bits:**  
 * [Commands and Permissions](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions)
 * [Developer API](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Developer-API)
+* [Discord Messages](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Discord-Messages)
 * [Force Replacements](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Force-Replacements)
 * [Time Input](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input)
