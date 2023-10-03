@@ -20,6 +20,13 @@ These are settings that are provided to both virtual trainer battles and wild ba
 
 ## Battle Rules
 
+| Setting | Description | Possible Options | Default |
+|-|-|-|-|
+| `` | | | |
+| `` | | | |
+| `` | | | |
+| `` | | | |
+| `` | | | |
 
 ***
 
