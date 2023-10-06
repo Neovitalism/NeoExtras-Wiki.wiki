@@ -31,9 +31,38 @@ These are settings that are provided to both virtual trainer battles and wild ba
 | `clauses` | The battle clauses used in the battle. | [Clauses Section](#Battle-Clauses) | |
 
 ### Battle Clauses
-All options here are provided by Pixelmon. Custom registered battle clauses are allowed in this section, however instead of using a custom key, they 
+All options here are provided by Pixelmon. Custom registered battle clauses are allowed in this section, however instead of using a custom key, they directly use the clause's ID in both the clause section and rejection messages.
 
-
+| Setting | Description | Possible Options | Default |
+|-|-|-|-|
+| `bag-clause` | Trainers cannot use items from their bags during battle. | true, false | false |
+| `baton-pass-clause` | Pokémon with the move Beton Pass cannot be used. | true, false | false |
+| `baton-pass-1-clause` | Only one Pokémon on a team can have the move beton pass. | true, false | false |
+| `chatter-clause` | Pokémon with the move chatter cannot be used. | true, false | false |
+| `drizzle-clause` | Pokémon with the ability Drizzle cannot be used. | true, false | false |
+| `drizzle-swim-clause` | A team cannot have a Pokémon with the ability Drizzle and another Pokémon with the ability Swift Swim. | true, false | false |
+| `drought-clause` | Pokémon with the ability Drought cannot be used. | true, false | false |
+| `endless-battle-clause` | Pokémon cannot have a combination of held items, moves, and abilities that would allow a battle to proceed endlessly. | true, false | false |
+| `evasion-clause` | Pokémon with the moves Double Team or Minimize cannot be used. | true, false | false |
+| `evasion-ability-clause` | Pokémon with abilities that raise evasiveness cannot be used. | true, false | false |
+| `cannot-forfeit` | The player cannot forfeit the battle. | true, false | false |
+| `inverse-battle` | Type matchups are reversed. | true, false | false |
+| `item-clause` | A team cannot have multiple Pokémon with the same held item. | true, false | false |
+| `legendary-clause` | Legendary Pokémon cannot be used. | true, false | false |
+| `mega-clause` | Mega Evolution cannot be used. | true, false | false |
+| `moody-clause` | Pokémon with the ability Moody cannot be used. | true, false | false |
+| `ohko-clause` | Pokémon with the moves Fissure, Guillotine, Horn Drill or Sheer Cold cannot be used. | true, false | false |
+| `species-clause` | A team cannot have multiple Pokémon that have the same Pokédex number. | true, false | false |
+| `sand-stream-clause` | Pokémon with the ability Sand Stream cannot be used. | true, false | false |
+| `shadow-tag-clause` | Pokémon with the ability Shadow Tag cannot be used. | true, false | false |
+| `sky-battle` | Only airborne Pokémon can be used. Certain ground-reliant moves cannot be used. | true, false | false |
+| `sleep-clause` | Only one Pokémon on a team can be asleep at a time. | true, false | false |
+| `smash-pass-clause` | Pokémon that have both the moves Shell Smash and Baton Pass cannot be used. | true, false | false |
+| `snow-warning-clause` | Pokémon with the ability Snow Warning cannot be used. | true, false | false |
+| `soul-dew-clause` | Latias and Latios that are holding a Soul Dew cannot be used. | true, false | false |
+| `speed-pass-clause` | Pokémon that have the move Baton Pass, a move/ability that boosts speed, and a move/ability that boosts another stat cannot be used. | true, false | false |
+| `swagger-clause` | Pokémon with the move Swagger cannot be used. | true, false | false |
+| `weather-speed-clause` | A team cannot have a Pokémon with a weather-setting ability and a Pokémon with an ability that boosts speed when that weather is active. | true, false | false |
 
 ***
 
