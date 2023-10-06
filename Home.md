@@ -19,4 +19,9 @@ All features are broken down on their respective page, found below or in the sid
 * [Force Replacements](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Force-Replacements)
 * [Time Input](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input)
 
+### Supported Platforms:
+* Arclight 1.16.5, Pixelmon 9.1.7+, Java 8+
+* Arclight 1.20.1, Pixelmon 9.2.3+, Java 17+
+* Mohist 1.20.1, Pixelmon 9.2.3+, Java 17+
+
 **This wiki is in progress, it may not have everything you're looking for.**
