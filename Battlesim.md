@@ -91,9 +91,12 @@ Pokémon configs are loaded in a very specific way. Firstly, the `spec` inputted
 | Setting | Description | Possible Options | Default |
 |-|-|-|-|
 | `spec` | The initial spec to be loaded. Species, form, and palette all belong here. This uses the same specs as the /pokegive command. You could technically create your entire pokémon through this. | Any pokémon spec. | "random" |
-| `overrides` | Overrides change specific details on the virtual pokémon. | [Overrides]() | |
+| `overrides` | Overrides change specific details on the virtual pokémon. | [Pokémon Override Section](#Pokémon-Override-Section) | |
 
-**Overrides**
+### Pokémon Override Section
+
+| Setting | Description | Possible Options | Default |
+|-|-|-|-|
 
 
 ***
