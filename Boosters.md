@@ -135,6 +135,7 @@ Catch boosters change the chances of catching a Pokémon based on your total cal
 | Placeholder | Description | Requires Player |
 |-|-|-|
 | `%neoextras_booster_catch_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the catching charm active. | true |
+| `%neoextras_booster_catch_player_charm_boost_percent%` | The value of the player's charm boost from the config, as a percent. Returns "0" if the player does not have the catching charm active. | true |
 | `%neoextras_booster_catch_player_has_charm%` | Whether or not the player has the catching charm active, in true/false notation. | true |
 
 ### Egg Steps Booster
@@ -152,6 +153,7 @@ The egg steps booster completely changes how Pixelmon calculates egg steps for t
 | Placeholder | Description | Requires Player |
 |-|-|-|
 | `%neoextras_booster_eggsteps_player_ability_boost%` | The value of the player's ability boost. Returns "1" if the player has no Pokémon in their party with a boosted ability. | true |
+| `%neoextras_booster_eggsteps_player_ability_boost_percent%` | The value of the player's ability boost, as a percent. Returns "0" if the player has no Pokémon in their party with a boosted ability. | true |
 | `%neoextras_booster_eggsteps_player_has_ability%` | Whether or not the player has a Pokémon with a boosted ability in their party, in true/false notation. | true |
 
 ### Experience Booster
@@ -170,6 +172,7 @@ Experience boosters multiply the amount of experience gained by the player's tot
 | Placeholder | Description | Requires Player |
 |-|-|-|
 | `%neoextras_booster_experience_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the exp charm active. | true |
+| `%neoextras_booster_experience_player_charm_boost_percent%` | The value of the player's charm boost from the config, as a percent. Returns "1" if the player does not have the exp charm active. | true |
 | `%neoextras_booster_experience_player_has_charm%` | Whether or not the player has the exp charm active, in true/false notation. | true |
 
 ### Hidden Ability Booster
@@ -190,6 +193,7 @@ Hidden ability boosters boost the chance that spawns assigned to the player are 
 | Placeholder | Description | Requires Player |
 |-|-|-|
 | `%neoextras_booster_hidden-ability_player_lure_boost%` | The value of the player's lure boost from the config. Returns "1" if the player does not have a hidden ability lure. | true |
+| `%neoextras_booster_hidden-ability_player_lure_boost_percent%` | The value of the player's lure boost from the config, as a percent. Returns "1" if the player does not have a hidden ability lure. | true |
 | `%neoextras_booster_hidden-ability_player_has_lure%` | Whether or not the player has a hidden ability lure active, in true/false notation. | true |
 | `%neoextras_booster_hidden-ability_player_rate%` | The player's calculated hidden ability rate. | true |
 | `%neoextras_booster_hidden-ability_player_roll%` | Rolls the chance that a Pokémon is hidden ability, in true/false notation. | true |
@@ -220,6 +224,9 @@ The default setting "global-personal-stack-type" is removed, as the combined val
 
 **Extra Placeholders:**  
 The placeholders `%neoextras_booster_legendary_player_multiplier%` and `%neoextras_booster_legendary_player_multiplier_percent%` are removed as the value goes unused.
+| Placeholder | Description | Requires Player |
+|-|-|-|
+| `%neoextras_booster_legendary_global_spawn_chance%` | The legendary spawn chance, shown in checkspawns legendary. | true |
 
 ### Shiny Booster
 ID: `shiny`
@@ -243,7 +250,9 @@ Shiny boosters manipulate the chance that spawns assigned to the player are shin
 | Placeholder | Description | Requires Player |
 |-|-|-|
 | `%neoextras_booster_shiny_player_charm_boost%` | The value of the player's charm boost from the config. Returns "1" if the player does not have the shiny charm active. | true |
+| `%neoextras_booster_shiny_player_charm_boost_percent%` | The value of the player's charm boost from the config, as a percent. Returns "1" if the player does not have the shiny charm active. | true |
 | `%neoextras_booster_shiny_player_lure_boost%` | The value of the player's lure boost from the config. Returns "1" if the player does not have a shiny lure. | true |
+| `%neoextras_booster_shiny_player_lure_boost_percent%` | The value of the player's lure boost from the config, as a percent. Returns "1" if the player does not have a shiny lure. | true |
 | `%neoextras_booster_shiny_player_has_charm%` | Whether or not the player has the shiny charm active, in true/false notation. | true |
 | `%neoextras_booster_shiny_player_has_lure%` | Whether or not the player has a shiny lure active, in true/false notation. | true |
 | `%neoextras_booster_shiny_player_rate%` | The player's calculated shiny rate. | true |
