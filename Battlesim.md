@@ -7,7 +7,7 @@ Battlesim battles are config based virtual battles, with the possibility of trai
 # Settings
 These are settings that are provided to both virtual trainer battles and wild battles. Each key on the first level of a battlesim file is the key used in the battlesim command. All command lists accept "{player}" as a placeholder, replacing the player's name, and support PlaceholderAPI placeholders parsed as the player. "Available in:" tells you what types of virtual battles the setting is available in.
 
-| Setting | Description | Possible Options | Default | Available in: |
+| Setting | Description | Possible Options | Default | Available In: |
 |-|-|-|-|-|
 | `name` | The name of the trainer shown in the battle UI. | Any text. | | Trainer |
 | `greeting` | The message the trainer gives in the battle UI upon entering battle. | Any text. | | Trainer |
@@ -77,10 +77,23 @@ All options here are provided by Pixelmon. Custom registered battle clauses are 
 | `weather-speed-clause` | A team cannot have a Pokémon with a weather-setting ability and a Pokémon with an ability that boosts speed when that weather is active. | true, false | false |
 
 ## Team Section
+This section determines the team that the virtual battle has. If the team section contains more pokémon than the battle allows, pokémon will be chosen at complete random to put into the team every time the virtual battle is battled. You can have an infinite amount of pokémon in a team section.
+
+| Setting | Description | Possible Options | Default | Available In: |
+|-|-|-|-|-|
+| `amount-of-pokemon` | The amount of pokémon the virtual trainer will have in their party. How many pokémon will be in a virtual wild battle is determined by the amount of pokémon that the `battle-type` battle rule allows. | 1-6 | 6 | Trainer |
+| `pokepaste` | Using pokepaste adds all pokémon from the pokepaste to the team list. Pokémon added from the paste will not change any stats dynamically. | A pokepaste link. | | Both |
+| Infinite Pokémon Keys | Each key represents a single pokémon. The key itself must be different for every pokémon in the specific team section, and is not used anywhere except for as a separator here. | [Pokémon Config](#pokémon-config) | | Both |
+
+### Pokémon Config
+Pokémon configs are loaded in a very specific way. Firstly, the `spec` inputted is loaded, then overrides are applied. Every pokémon done through Pokémon Keys are dynamic, meaning every time you battle the virtual battle, the pokémon can be different.
 
 | Setting | Description | Possible Options | Default |
 |-|-|-|-|
+| `spec` | The initial spec to be loaded. Species, form, and palette all belong here. This uses the same specs as the /pokegive command. You could technically create your entire pokémon through this. | Any pokémon spec. | "random" |
+| `overrides` | Overrides change specific details on the virtual pokémon. | [Overrides]() | |
 
+**Overrides**
 
 
 ***
