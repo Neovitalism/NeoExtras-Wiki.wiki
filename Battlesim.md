@@ -1,24 +1,36 @@
 ***
 # Overview
-Battlesim battles are config based virtual battles, with the possibility of trainer battles and wild battles. Each battle type functions differently. See more on the two types below. Battlesim folders support infinite subfolders, and each battlesim file supports infinite battlesim keys. 
+Battlesim battles are config based virtual battles, with the possibility of trainer battles and wild battles. Each battle type functions differently. See more on the two types below. Battlesim folders support infinite subfolders, and each battlesim file supports infinite battlesim keys. To declare a battlesim file to be a trainer, it must go in `/plugins/NeoExtras/battlesim/trainers/`. To declare a battlesim file to be wild, it must go in `/plugins/NeoExtras/battlesim/wild/`.
 
 ***
 
-# General Settings
-These are settings that are provided to both virtual trainer battles and wild battles. Each key on the first level of a battlesim file is the key used in the battlesim command. All command lists accept "{player}" as a placeholder, replacing the player's name.
+# Settings
+These are settings that are provided to both virtual trainer battles and wild battles. Each key on the first level of a battlesim file is the key used in the battlesim command. All command lists accept "{player}" as a placeholder, replacing the player's name, and support PlaceholderAPI placeholders parsed as the player. "Available in:" tells you what types of virtual battles the setting is available in.
 
-| Setting | Description | Possible Options | Default |
-|-|-|-|-|
-| `boss-tier` | The boss tier of the battle. | Any boss tier ID. | "none" |
-| `evolution-item` | The evolution item(s) that the virtual battle owns. | "none", "mega", "dynamax", "both" | "none" |
-| `battle-start-commands` | The commands run when the virtual battle begins. | A list of commands to run. | |
-| `player-win-commands` | The commands run when the player wins the battle. | A list of commands to run. | |
-| `player-loss-commands` | The commands run when the player loses the battle. | A list of commands to run. | |
-| `can-battle-permission` | The permission required to battle this virtual battle. | Any permission node. | |
-| `cannot-battle-message` | The message sent to the player if they do not have the `can-battle-permission`. | |
-| `rules` | The rules that pertain to the battle. | [Rules Section](#Battle-Rules) | |
+| Setting | Description | Possible Options | Default | Available in: |
+|-|-|-|-|-|
+| `name` | The name of the trainer shown in the battle UI. | Any text. | | Trainer |
+| `greeting` | The message the trainer gives in the battle UI upon entering battle. | Any text. | | Trainer |
+| `trainer-win-message` | The message the trainer gives in the battle UI upon the trainer winning the battle. | Any text. | | Trainer |
+| `trainer-lose-message` | The message the trainer gives in the battle UI upon the trainer losing the battle. | Any text. | | Trainer |
+| `win-money` | The amount of money the trainer rewards to the player upon defeat. | Any integer. | 0 | Trainer |
+| `fires-broadcasts` | Whether or not the virtual wild battles fire Broadcasts and get added to the Tracker. | true, false | false | Wild |
+| `boss-tier` | The boss tier of the battle. | Any boss tier ID. | "none" | Both |
+| `battle-ai` | The battle AI of the trainer. | "advanced", "aggressive", "default", "random", "tactical" | "default" | Trainer |
+| `evolution-item` | The evolution item(s) that the virtual battle owns. | "none", "mega", "dynamax", "both" | "none" | Both |
+| `battle-start-commands` | The commands run when the virtual battle begins. | A list of commands to run. | | Both |
+| `player-catch-commands` | The commands run when the player catches the virtual wild pokémon. | A list of commands to run. | | Wild |
+| `player-win-commands` | The commands run when the player wins the battle. | A list of commands to run. | | Both |
+| `player-forfeit-commands` | The commands run when the player forfeits against the virtual trainer. | A list of commands to run. | | Trainer |
+| `player-flee-commands` | The commands run when the player flees from the virtual wild battle. | A list of commands to run. | | Wild |
+| `player-loss-commands` | The commands run when the player loses the battle. | A list of commands to run. | | Both |
+| `can-battle-permission` | The permission required to battle this virtual battle. | Any permission node. | | Both |
+| `cannot-battle-message` | The message sent to the player if they do not have the `can-battle-permission`. | Any text. | | Both |
+| `rules` | The rules that pertain to the battle. | [Rules Section](#Battle-Rules) | | Both |
+| `team` | The virtual battle's team. | [Team Section](#Team-Section) | | Both |
 
 ## Battle Rules
+All rules are available in both Trainer and Wild virtual battles.
 
 | Setting | Description | Possible Options | Default |
 |-|-|-|-|
@@ -31,7 +43,7 @@ These are settings that are provided to both virtual trainer battles and wild ba
 | `clauses` | The battle clauses used in the battle. | [Clauses Section](#Battle-Clauses) | |
 
 ### Battle Clauses
-All options here are provided by Pixelmon. Custom registered battle clauses are allowed in this section, however instead of using a custom key, they directly use the clause's ID in both the clause section and rejection messages.
+All options here are provided by Pixelmon. Custom registered battle clauses are allowed in this section, however instead of using a custom key, they directly use the clause's ID in both the clause section and rejection messages. All clauses are available in both Trainer and Wild virtual battles.
 
 | Setting | Description | Possible Options | Default |
 |-|-|-|-|
@@ -63,6 +75,13 @@ All options here are provided by Pixelmon. Custom registered battle clauses are 
 | `speed-pass-clause` | Pokémon that have the move Baton Pass, a move/ability that boosts speed, and a move/ability that boosts another stat cannot be used. | true, false | false |
 | `swagger-clause` | Pokémon with the move Swagger cannot be used. | true, false | false |
 | `weather-speed-clause` | A team cannot have a Pokémon with a weather-setting ability and a Pokémon with an ability that boosts speed when that weather is active. | true, false | false |
+
+## Team Section
+
+| Setting | Description | Possible Options | Default |
+|-|-|-|-|
+
+
 
 ***
 
