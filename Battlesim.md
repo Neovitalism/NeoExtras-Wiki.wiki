@@ -1,6 +1,6 @@
 ***
 # Overview
-Battlesim battles are config based virtual battles, with the possibility of trainer battles and wild battles. Each battle type functions differently. See more on the two types below. Battlesim folders support infinite subfolders, and each battlesim file supports infinite battlesim keys. To declare a battlesim file to be a trainer, it must go in `/plugins/NeoExtras/battlesim/trainers/`. To declare a battlesim file to be wild, it must go in `/plugins/NeoExtras/battlesim/wild/`.
+Battlesim battles are config based virtual battles, with the possibility of trainer battles and wild battles. Each battle type functions differently. See more on the two types below. Battlesim folders support infinite subfolders, and each battlesim file supports infinite battlesim keys. To declare a battlesim file to be a trainer, it must go in `/plugins/NeoExtras/battlesim/trainers/`. To declare a battlesim file to be wild, it must go in `/plugins/NeoExtras/battlesim/wild/`. To see how to start a battle, see [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions).
 
 ***
 
