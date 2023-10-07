@@ -1,7 +1,7 @@
 ***
 
 # Overview
-All commands and permissions added by NeoExtras are listed here. "[]" indicates that an argument is non-optional, while "<>" indicates that the argument is optional. "|" indicates that 
+All commands and permissions added by NeoExtras are listed here. "[ ]" indicates that an argument is non-optional, while "<>" indicates that the argument is optional.
 
 | Command | Permission | Description | Syntax | 
 |-|-|-|-|
