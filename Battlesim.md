@@ -97,7 +97,19 @@ Pokémon configs are loaded in a very specific way. Firstly, the `spec` inputted
 
 | Setting | Description | Possible Options | Default |
 |-|-|-|-|
-
+| `ability` | The pokémon's ability. | Any ability ID. | A random ability from the pokémon. |
+| `evs` | The pokémon's evs. This section comes with 6 child keys, `hp`, `atk`, `def`, `spatk`, `spdef`, and `speed`, which correspond to their respective stats. | Any child key or combination of child keys, each connected to an integer. | All children set to 0. |
+| `gender` | The pokémon's gender. | "male", "female", "genderless" | A random gender, based on the pokémon's gender ratio. |
+| `growth` | The pokémon's growth. | "Microscopic", "Pygmy", "Runt", "Small", "Ordinary", "Huge", "Giant", "Enormous", "Ginormous" | A random growth between Pygmy and Enormous. |
+| `held-item` | The pokémon's held item. | The material name of any item, formatted as "namespace":"itemName". | No held item. |
+| `ivs` | The pokémon's ivs. This section comes with 7 child keys, 6 of which correspond to their respective stats: `hp`, `atk`, `def`, `spatk`, `spdef`, and `speed`, the final child key being `guaranteed-max` which sets that amount of random stats to 31. | Any child key or combination of child keys, each connected to an integer. | Random IVs, 0 `guaranteed-max`. |
+| `level` | The pokémon's level. | Any number between 1 and 100. | A random level within the pokémon's spawnset. |
+| `moves` | A list of the pokémon's moves. | A list with any move names. | Random moves within the pokémon's levelup learnset. |
+| `nature` | The pokémon's nature. | The ID of any nature. | A random nature. |
+| `nickname` | The pokémon's nickname. | Any text. Supports colour codes. | No nickname. |
+| `unbreedable` | Whether or not the pokémon is unbreedable. | true, false | false |
+| `uncatchable` | Whether or not the pokémon is uncatchable. | true, false | false |
+| `untradable` | Whether or not the pokémon is untradable. | true, false | false |
 
 ***
 
