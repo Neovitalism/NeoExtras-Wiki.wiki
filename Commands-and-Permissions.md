@@ -4,9 +4,9 @@
 
 | Command | Permission | Description | Syntax | 
 |-|-|-|-|
-| `battlesim` | `neoextras.battlesim` | The command to start a [battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey]` |
-| `battlesim` | `neoextras.battlesim.[virtualKey]` | The permission used to allow players access to each [battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey]` |
-| `battlesim` | `neoextras.battlesim.other` | The permission used to be able to target another player to start a [battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey] <target>` |
+| `battlesim` | `neoextras.battlesim` | The command to start a [Battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey]` |
+| `battlesim` | `neoextras.battlesim.[virtualKey]` | The permission used to allow players access to each [Battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey]` |
+| `battlesim` | `neoextras.battlesim.other` | The permission used to be able to target another player to start a [Battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey] <target>` |
 | `booster` | `neoextras.booster` | The command to start a booster for the target. The time argument uses [Time Input](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input), and the optional cause argument is used to pass who started the booster into messages. If the cause argument is not used, it will be replaced with the command sender's name. | `/booster start [boosterID] [target] [multiplier] [time] <cause>` |
 | `booster` | `neoextras.booster` | The command to list boosts for a target. Clicking on a booster in this list will generate the stop command automatically by default. | `/booster list [type] [target]` |
 | `booster` | `neoextras.booster` | The command to stop a booster. | `/booster stop [type] [target] [index]\|all` |
