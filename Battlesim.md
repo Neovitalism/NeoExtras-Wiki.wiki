@@ -113,4 +113,39 @@ Pokémon configs are loaded in a very specific way. Firstly, the `spec` inputted
 
 ***
 
-**This wiki is in progress, it may not have everything you're looking for.**
+# Rejection Messages
+Rejection messages are all found in the `/NeoExtras/lang/battlesim-lang.yml` file. Each rejection message corresponds to a different reason why the player cannot battle the virtual battle. Each rejection message has a "player" and "sender" message. Player messages are sent to the player targetted in the command, and sender messages are sent to the sender of the command. If the player and sender are the same player, only the player message will be sent. Custom rejection reasons and messages can be added via the [API](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Developer-API).
+
+| Rejection Key | Cause |
+|-|-|
+| `already-in-battle` | The player is already in a battle. |
+| `no-pokemon` | The player has no pokémon in their party. |
+| `not-enough-pokemon` | The player has less pokémon in their party than the `battle-type` requires. |
+| `too-many-pokemon-fainted` | The player has less alive pokémon in their party than the `battle-type` requires. |
+| `too-many-pokemon` | The player has more pokémon in their party than `max-pokemon-allowed`. |
+| `over-level-cap` | At least 1 pokémon in the player's party is over the `level-cap`. This is ignored if `raise-to-cap` is true. |
+| `baton-pass-clause` | The player's party does not satisfy the `baton-pass-clause` clause. |
+| `baton-pass-1-clause` | The player's party does not satisfy the `baton-pass-1-clause` clause. |
+| `chatter-clause` | The player's party does not satisfy the `chatter-clause` clause. |
+| `drizzle-clause` | The player's party does not satisfy the `drizzle-clause` clause. |
+| `drizzle-swim-clause` | The player's party does not satisfy the `drizzle-swim-clause` clause. |
+| `drought-clause` | The player's party does not satisfy the `drought-clause` clause. |
+| `endless-battle-clause` | The player's party does not satisfy the `endless-battle-clause` clause. |
+| `evasion-clause` | The player's party does not satisfy the `evasion-clause` clause. |
+| `evasion-ability-clause` | The player's party does not satisfy the `evasion-ability-clause` clause. |
+| `item-clause` | The player's party does not satisfy the `item-clause` clause. |
+| `legendary-clause` | The player's party does not satisfy the `legendary-clause` clause. |
+| `mega-clause` | The player's party does not satisfy the `mega-clause` clause. |
+| `moody-clause` | The player's party does not satisfy the `moody-clause` clause. |
+| `ohko-clause` | The player's party does not satisfy the `ohko-clause` clause. |
+| `species-clause` | The player's party does not satisfy the `species-clause` clause. |
+| `sand-stream-clause` | The player's party does not satisfy the `sand-stream-clause` clause. |
+| `shadow-tag-clause` | The player's party does not satisfy the `shadow-tag-clause` clause. |
+| `smash-pass-clause` | The player's party does not satisfy the `smash-pass-clause` clause. |
+| `snow-warning-clause` | The player's party does not satisfy the `snow-warning-clause` clause. |
+| `soul-dew-clause` | The player's party does not satisfy the `soul-dew-clause` clause. |
+| `speed-pass-clause` | The player's party does not satisfy the `speed-pass-clause` clause. |
+| `swagger-clause` | The player's party does not satisfy the `swagger-clause` clause. |
+| `weather-speed-clause` | The player's party does not satisfy the `weather-speed-clause` clause. |
+
+***
