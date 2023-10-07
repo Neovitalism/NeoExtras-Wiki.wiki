@@ -1,9 +1,7 @@
 ***
+# Commands
+"[ ]" indicates that an argument is non-optional, while "<>" indicates that the argument is optional.
 
-# Overview
-All commands and permissions added by NeoExtras are listed here. "[ ]" indicates that an argument is non-optional, while "<>" indicates that the argument is optional.
-
-## Commands
 | Command | Permission | Description | Syntax | 
 |-|-|-|-|
 | `battlesim` | `neoextras.battlesim` | The command to start a [battlesim](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Battlesim) battle. | `/battlesim [virtualKey]` |
@@ -21,7 +19,9 @@ All commands and permissions added by NeoExtras are listed here. "[ ]" indicates
 | `testbroadcast` | `neoextras.testbroadcast` | The command used to test a [Broadcast](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts) by looking at the pokémon you'd like to test. The type argument can be `spawning`, `catching`, `defeating`, `despawning`, or `hatching`. | `/testbroadcast [type]` |
 | `togglebattles` | `neoextras.togglebattles` | A command to allow players to toggle whether or not they can be battled. | `/togglebattles` |
 
-## Extra Permissions
+***
+
+# Extra Permissions
 | Permission | Description |
 |-|-|
 | `neoextras.broadcasts.adminmessage` | The permission to allow a player to see the `admin-message` on a broadcast. |
