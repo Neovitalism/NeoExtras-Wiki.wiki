@@ -24,7 +24,7 @@
 # Extra Permissions
 | Permission | Description |
 |-|-|
-| `neoextras.broadcasts.adminmessage` | The permission to allow a player to see the `admin-message` on a broadcast. |
+| `neoextras.broadcasts.adminmessage` | The permission to allow a player to see the `admin-message` on a [Broadcast](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts). |
 | `neoextras.sprite.override` | The permission to allow a player to ignore the [Sprite Blacklist](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features#Sprite-Blacklist). |
 
 ***
