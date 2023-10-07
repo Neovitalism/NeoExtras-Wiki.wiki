@@ -19,7 +19,8 @@ All commands and permissions added by NeoExtras are listed here. "[]" indicates 
 | `recentspawns` | `neoextras.recentspawns.specific` | The command to open a specific [Pokémon Tracker](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Pokémon-Tracker) GUI. | `/recentspawns [trackerID]` |
 | `testbroadcast` | `neoextras.testbroadcast` | The command used to test a [Broadcast](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts) by looking at the pokémon you'd like to test. The type argument can be `spawning`, `catching`, `defeating`, `despawning`, or `hatching`. | `/testbroadcast [type]` |
 | `togglebattles` | `neoextras.togglebattles` | A command to allow players to toggle whether or not they can be battled. | `/togglebattles` |
-| | `neoextras.sprite.override` | The permission used to ignore the [Sprite Blacklist](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellanous/#Sprite-Blacklist) | |
+| | `neoextras.broadcasts.adminmessage` | The permission to allow a player to see the `admin-message` on a broadcast. | |
+| | `neoextras.sprite.override` | The permission to allow a player to ignore the [Sprite Blacklist](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellanous/#Sprite-Blacklist). | |
 
 ***
 
