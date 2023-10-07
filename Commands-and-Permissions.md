@@ -14,5 +14,9 @@ All commands and permissions added by NeoExtras are listed here. "[]" indicates 
 | `bossbomb` | `neoextras.bossbomb` | A command used to turn pokemon into bosses within a radius of the target. If a target is not declared, it will be assumed to be global. If radius is not declared, it will default to 100. If maxPokemon is not declared, it will default to no max. maxPokemon is counted per-player in the case of a global bossbomb. | `/bossbomb [bossType] <target> <radius> <maxPokemon>` |
 | `cutlegendtimer` | `neoextras.cutlegendtimer` | A command used to cut time off of the current legend timer. The time argument uses [Time Input](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input). | `/cutlegendtimer [time]` |
 | `neoextras` | `neoextras.reload` | The reload command for NeoExtras. The [module] argument can be `all`, `assets`, `battlesim`, `boosters`, `broadcasts`, `lang`, or `miscellaneous`. | `/neoextras reload [module]` |
+| `pokepastegive` | `neoextras.pokepastegive` | A command used to give a player all pokémon from a pokepaste. | `/pokepastegive [player] [pokepaste]` |
+| `recentspawns` | `neoextras.recentspawns` | The command to open the main [Recent Spawns](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Recent-Spawns) GUI. | `/recentspawns` |
+
+
 
 **This wiki is in progress, it may not have everything you're looking for.**
