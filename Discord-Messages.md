@@ -19,11 +19,11 @@ Discord messages are messages sent to discord if DiscordSRV is installed. Removi
           text: "**A Legendary pokémon spawned!**"
           # url: ""
         description: "A Legendary {palette}{form}{pokemon} spawned <t:{unix}:R> on {player} at {x}, {y}, {z} in a{n} {biome} biome in {world}!"
-        fields:
-          example-field:
-            name: "Example Field Name"
-            text: "Example Field Text"
-            inline: true
+        fields: # The fields section. Supports infinite fields.
+          example-field: # This name does not matter.
+            name: "Example Field Name" # The name of the field.
+            text: "Example Field Text" # The text in the field.
+            inline: true # Whether or not the field is inlined.
         footer:
           text: "Courtesy of NeoExtras <3"
           # image-url: ""
