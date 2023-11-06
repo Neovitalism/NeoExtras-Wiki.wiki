@@ -70,4 +70,5 @@ All options below are always possible in any "discord" section.
         name: "NeoExtras"
         avatar-url: "https://raw.githubusercontent.com/Neovitalism/NeoExtras-Wiki/main/NeoExtras.png"
 ```
+***
 **This wiki is in progress, it may not have everything you're looking for.**
