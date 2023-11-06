@@ -45,24 +45,29 @@ All options below are always possible in any "discord" section.
 
 ## Format Example
 ```yaml
+      channel: "neoextras"
+      message: "This is a cool NeoExtras message!"
       embed:
         color: "#FFFFFF"
         author:
           text: "Neovitalism"
           url: "https://github.com/Neovitalism"
           image-url: "https://avatars.githubusercontent.com/u/70066544?s=400&u=95129eee6ed08e3da1d7bd285ecd04a0eee5f56e&v=4"
-        thumbnail-url: ""
-        title: # The title of the embed.
-          text: "**A Legendary pokémon spawned!**"
-          # url: ""
-        description: "A Legendary {palette}{form}{pokemon} spawned <t:{unix}:R> on {player} at {x}, {y}, {z} in a{n} {biome} biome in {world}!"
-        fields: # The fields section. Supports infinite fields.
-          example-field: # This name does not matter.
-            name: "Example Field Name" # The name of the field.
-            text: "Example Field Text" # The text in the field.
-            inline: true # Whether or not the field is inlined.
+        thumbnail-url: "https://raw.githubusercontent.com/Neovitalism/NeoExtras-Wiki/main/NeoExtras.png"
+        title:
+          text: "**A discord message from NeoExtras!**"
+          url: "https://github.com/Neovitalism"
+        description: "This is just an example discord message from NeoExtras, being sure to use every option available."
+        fields:
+          example-field:
+            name: "NeoExtras is cool!"
+            text: "The proof is all over!"
+            inline: true
         footer:
           text: "Courtesy of NeoExtras <3"
-          # image-url: ""
+          image-url: "https://raw.githubusercontent.com/Neovitalism/NeoExtras-Wiki/main/NeoExtras.png"
+      webhook:
+        name: "NeoExtras"
+        avatar-url: "https://raw.githubusercontent.com/Neovitalism/NeoExtras-Wiki/main/NeoExtras.png"
 ```
 **This wiki is in progress, it may not have everything you're looking for.**
