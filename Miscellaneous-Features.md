@@ -105,10 +105,31 @@ These are the specific cooldowns for specific worlds, and the global cooldown. F
 ```
 
 ## Pokéball Hit Commands
-Pokéball Hit Commands are commands linked to specific entities that execute when a player's party pokéball hits the entity.
+Pokéball Hit Commands are commands linked to specific entities that execute when a player's party pokéball hits the entity. All options below are found under the `pokeball-hit-commands` section in `miscellaneous.yml`.
+### Base Config
+| Option | Default Value | Description |
+|-|-|-|
+| `enabled` | `false` | Whether or not Pokéball Hit Commands is enabled. |
+| `uuids` | | The UUID section which determines the commands run by hitting the specified entity with a pokeball. |
+
+### UUID Config
+Each UUID key under `uuids` is a UUID Config. Each UUID should be owned by an entity. Options below are available in the UUID config.
+| Option | Description |
+|-|-|
+| `cancel-event` | Whether or not the event gets cancelled when the specified entity is hit. |
+| `commands` | A list of commands to be run when the specified entity is hit. |
+
+**Example**
+```yaml
+  uuids:
+    "8076ec7e-1272-275d-b4e1-0bc5045c763d":
+      cancel-event: true
+      commands:
+        - battlesim ExampleTrainer {player}
+```
 
 ## Battle Toggler
-Battle Toggler is a command that toggles whether or not you are accepting battles from other players, to prevent the battle screen from opening up. To toggle your battle status, the command `/togglebattles` should be used.
+Battle Toggler is a command that toggles whether or not you are accepting battles from other players, to prevent the battle screen from opening up. To toggle your battle status, the command `/togglebattles` should be used. Only the lang is in this file. See [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-And-Permissions) to see the permission to use the command.
 
 ***
 
