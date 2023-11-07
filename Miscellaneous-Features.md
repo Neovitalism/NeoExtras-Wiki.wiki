@@ -33,7 +33,7 @@ AFK Spawn Disabler disables specific spawns on players when they are marked as A
 | `trainers` | `true` | Disables all trainer spawns from occurring on AFK players. |
 | `pokemon` | `false` | Disables all pokémon spawns from occurring on AFK players. |
 | `shinies` | `true` | Disables shinies from spawning on AFK players. |
-| `special-textures` | `true` | Disables special textured pokémon from spawning on AFK players. This is not yet implemented until |
+| `special-textures` | `true` | Disables special textured pokémon from spawning on AFK players. This is not yet implemented until [Texture Spawning](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Texture-Spawning) is. |
 | `ultra-beasts` | `true` |
 | `legendaries` | `true` |
 | `wormholes` | `true` |
