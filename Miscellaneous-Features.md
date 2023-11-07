@@ -81,10 +81,11 @@ Channeling Cooldown stops players from using Channeling repeatedly, and puts a c
 | `disallowed-world-message` | "{prefix} &cYou cannot summon lightning in {world}!" | The message sent to the player when they attempt to use channeling in a disabled world. |
 
 ### Cooldown Section
-These are the specific cooldowns for specific worlds, and the global cooldown. Options found below. If the key is the
+These are the specific cooldowns for specific worlds, and the global cooldown. Firstly, NeoExtras searches for the world name. If the world name is not found as a cooldown, then NeoExtras uses global. Options found below. 
 | Option | Description |
 |-|-|
-| `cooldown`
+| `cooldown` | How many seconds channeling will be on cooldown for after use. Setting to 0 makes the world have no cooldown, and -1 disallows channeling from ever being in that world. |
+| `cooldown-message` | The message sent when the player is on cooldown. Placeholders are "{seconds}" for how many seconds until they can use channeling again, and {world} for the world name. |
 
 **Examples** 
 ```yaml
