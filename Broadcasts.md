@@ -1,16 +1,16 @@
 ***
 
 # Overview
-Broadcasts are exactly as they sound. They broadcast specific pokémon events. Possible events are [spawning](#spawning), [catching](#catching), [defeating](#defeating), [despawning](#despawning), and [hatching](#hatching). To disable all broadcasts, at the top of `pixelmon-broadcasts.yml`, change `enabled` to false.
-
-## The Basics
-Each message is determined by a [Pokémon Specification](#pokémon-specifications). Messages are checked in the order they are put in the config, top to bottom. Once the pokémon matches one of the specs, no more will be checked. Each spec has 4 ways to send the message, found below. You can test any broadcast by running '/testbroadcast [broadcast-type]' and looking at a pokémon. All in-game messages support MiniMessage, as well as & codes.
+Broadcasts are exactly as they sound. They broadcast specific pokémon events. Possible events are found [here](#events). To disable all broadcasts, at the top of `pixelmon-broadcasts.yml`, change `enabled` to false. Each message is determined by a [Pokémon Specification](#pokémon-specifications). Messages are checked in the order they are put in the config, top to bottom. Once the pokémon matches one of the specs, no more will be checked, and the one that succeeded will broadcast. Each spec has 4 ways to send the message, found below. You can test any broadcast by running '/testbroadcast [broadcast-type]' and looking at a pokémon. All in-game messages support MiniMessage, as well as & codes.
 | Option | Description |
 |-|-|
 | `global-message` | The message sent to all online players. |
 | `player-message` | The message sent to the acting player. This is available in all events except for despawning. |
 | `admin-message` | The message sent to online players with the permission `neoextras.broadcasts.adminmessage`. |
 | `discord` | The discord message sent to the specified channel. The way to configure the discord message can be found [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Discord-Messages). There are discord specific placeholders, found [here](#discord-placeholders). |
+
+## Events
+These are the events in which broadcasts can occur. Possible events are spawning, catching, defeating, despawning, and hatching. Each event is it's own config section in `pixelmon-broadcasts.yml`.
 
 ## Pokémon Specifications
 These are the specifications that broadcasts recognize, and will check for. Multiple specs must be separated by a comma.
@@ -86,5 +86,3 @@ These are placeholders specific to discord messages. These will not work in-game
 | `{pokemon-sprite}` | Attempts to get the pokémon's sprite image, and includes it as the URL. This only works in author.image-url, thumbnail-url, and footer.image-url in the embed section due to a limitation with discord. Firstly, this placeholder checks against the loaded assets in /assets/. Reload the loaded assets with `/neoextras reload assets`. Custom palette and form sprites should be placed in the exact path they are in your resource pack to be loaded in. If a sprite is not found in the assets folder, this placeholder then goes on to check your Pixelmon jar for the sprite. If you're using the server jar, this will always fail. For this fallback, use the universal jar on your server. It makes no difference. If no sprite is found inside the Pixelmon jar, then this placeholder will return NeoExtra's icon as a fail-safe. This placeholder keeps the image's original size when adding it to the embed. To change the size, use `{pokemon-sprite:[size]}`, where [size] is the common size you want. |
 
 ***
-
-**This wiki is in progress, it may not have everything you're looking for.**
