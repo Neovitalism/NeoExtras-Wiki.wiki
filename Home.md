@@ -23,5 +23,3 @@ All features are broken down on their respective page, found below or in the sid
 * Arclight 1.16.5, Pixelmon 9.1.7+, Java 8+
 * Arclight 1.20.2, Pixelmon 9.2.5+, Java 17+
 * Mohist 1.20.2, Pixelmon 9.2.5+, Java 17+
-
-**This wiki is in progress, it may not have everything you're looking for.**
