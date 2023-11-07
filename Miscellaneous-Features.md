@@ -2,7 +2,7 @@
 
 # Overview
 Miscellaneous Features are the smaller features found in NeoExtras, each found below. All config related to these features is found in `miscellaneous.yml`.
-Current features include:
+Currently, Miscellaneous Features include:
 - [External Damage Prevention](#external-damage-prevention)
 - [Pokémon Collision Disabler](#pokémon-collision-disabler)
 - [Citizens Message Cleaner](#citizens-message-cleaner)
