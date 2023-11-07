@@ -17,11 +17,17 @@ Currently, Miscellaneous Features include:
 ## External Damage Prevention
 External Damage Prevention disables pokémon from being damaged by external sources like lava, fire, or drowning. Default on. To disable, set `prevent-external-damage` in `miscellaneous.yml` to `false`.
 
+***
+
 ## Pokémon Collision Disabler
 Pokémon Collision Disabler stops players and pokémon from being able to collide with other pokémon. Enabling this means players can no longer collide with each other, as well. Default off. To enable, set `disable-pokemon-collision` in `miscellaneous.yml` to `true`.
 
+***
+
 ## Citizens Message Cleaner
 Citizens Message Cleaner stops Citizens NPCs from displaying "[Citizens NPC] has no pokémon that can battle!" when a pokéball is thrown at it. Default on. To disable, set `disable-citizens-no-pokemon-messages` in `miscellaneous.yml` to `false`.
+
+***
 
 ## AFK Spawn Disabler
 AFK Spawn Disabler disables specific spawns on players when they are marked as AFK. Currently only supports EssentialsX and CMI by default. Support for more AFK solutions can be requested, or there is API to set your own. All options below are found under the `afk-spawn-disabler` section in `miscellaneous.yml`.
@@ -37,6 +43,8 @@ AFK Spawn Disabler disables specific spawns on players when they are marked as A
 | `ultra-beasts` | `true` | Disables ultra beasts from spawning on AFK players. |
 | `legendaries` | `true` | Disables legendaries from spawning on AFK players. |
 | `wormholes` | `true` | Disables ultra space wormholes from spawning on AFK players. |
+
+***
 
 ## Sprite Head Blacklist
 Sprite Head Blacklist stops players from putting specific pokémon sprites on their head, or all. All options below are found under the `sprite-head-blacklist` section in `miscellaneous.yml`.
@@ -71,6 +79,8 @@ Each blacklisted sprite is defined by a key (must be different from other keys),
       species: "797"
 ```
 
+***
+
 ## Channeling Cooldown
 Channeling Cooldown stops players from using Channeling repeatedly, and puts a cooldown on it. This was made to hinder mass farming of Thunder Stone Ore.  All options below are found under the `channeling-cooldown` section in `miscellaneous.yml`.
 ### Base Config
@@ -104,6 +114,8 @@ These are the specific cooldowns for specific worlds, and the global cooldown. F
       cooldown: -1
 ```
 
+***
+
 ## Pokéball Hit Commands
 Pokéball Hit Commands are commands linked to specific entities that execute when a player's party pokéball hits the entity. All options below are found under the `pokeball-hit-commands` section in `miscellaneous.yml`.
 ### Base Config
@@ -127,6 +139,8 @@ Each UUID key under `uuids` is a UUID Config. Each UUID should be owned by an en
       commands:
         - battlesim ExampleTrainer {player}
 ```
+
+***
 
 ## Battle Toggler
 Battle Toggler is a command that toggles whether or not you are accepting battles from other players, to prevent the battle screen from opening up. To toggle your battle status, the command `/togglebattles` should be used. Only the lang is in this file. See [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-And-Permissions) to see the permission to use the command.
