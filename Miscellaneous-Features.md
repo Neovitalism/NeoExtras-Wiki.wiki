@@ -132,5 +132,3 @@ Each UUID key under `uuids` is a UUID Config. Each UUID should be owned by an en
 Battle Toggler is a command that toggles whether or not you are accepting battles from other players, to prevent the battle screen from opening up. To toggle your battle status, the command `/togglebattles` should be used. Only the lang is in this file. See [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-And-Permissions) to see the permission to use the command.
 
 ***
-
-**This wiki is in progress, it may not have everything you're looking for.**
