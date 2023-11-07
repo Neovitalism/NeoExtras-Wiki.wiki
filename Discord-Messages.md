@@ -45,6 +45,7 @@ All options below are always possible in any "discord" section.
 
 ## Format Example
 ```yaml
+    discord:
       channel: "neoextras"
       message: "This is a cool NeoExtras message!"
       embed:
