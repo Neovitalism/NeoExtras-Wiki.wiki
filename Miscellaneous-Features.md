@@ -12,6 +12,8 @@ Current features include:
 - [Pokéball Hit Commands](#pokéball-hit-commands)
 - [Battle Toggler](#battle-toggler)
 
+***
+
 ## External Damage Prevention
 External Damage Prevention disables pokémon from being damaged by external sources like lava, fire, or drowning.
 
