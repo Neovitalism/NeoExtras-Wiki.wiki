@@ -23,7 +23,7 @@ The main config includes most data on the main GUI and some other options, gone 
 | `static-items` | The items that are always the same in the main GUI. These items will never update. To see how to declare an item, see [here](#item-config). |
 
 ### Item Config
-This is how items should be defined. Each item should have it's own unique key. See below for the options available on items, and examples from the default main GUI.
+This is how items should be defined. Each item should have it's own unique key. See below for the options available on items, and examples from the default main GUI. Both an `item` section and `slots` list are required to display the item.
 | Option | Description |
 |-|-|
 | `material` | The material of the item. |
@@ -80,10 +80,16 @@ Status replacers are text in which replace on the pokémon item(s) based on the 
 ***
 
 # Tracker Configs
-Tracker configs are what create individual trackers. Multiple trackers can be in the same file, and tracker files can be in infinite folders, as long as it's in the `/trackers/` folder. There are 4 trackers by default, "shiny", "legendary", "ultrabeast", and "hiddenability". "hiddenability" is not visible through the main GUI by default. The config is explained below.
+Tracker configs are what create individual trackers. Multiple trackers can be in the same file, and tracker files can be in infinite folders, as long as it's in the `/trackers/` folder. There are 4 trackers by default, "shiny", "legendary", "ultrabeast", and "hiddenability". "hiddenability" is not visible through the main GUI by default. You can create as many trackers as you want. The config is explained below.
 
 ## Config Setup
-Each base key in each tracker config should be a spec. Available specs are the same as broadcasts, found [here]().
+Each base key in each tracker config should be a spec. Available specs are the same as broadcasts, found [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts#pok%C3%A9mon-specifications). Options available in each tracker are found below.
+| Option | Description |
+|-|-|
+| `name` | The name of the tracker, used for save data and the `/recentspawns` command. |
+| `amount-to-track` | The amount of pokémon to track and save. |
+| `cover-items` | The items this tracker displays in the main GUI. These items parse placeholders as the latest tracked pokémon, using the same placeholder as broadcasts, found [here](). With each cover item, 3 options are present.  |
+ 
 
 ***
 **This wiki is in progress, it may not have everything you're looking for.**
