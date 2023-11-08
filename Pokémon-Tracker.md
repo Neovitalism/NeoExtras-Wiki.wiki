@@ -5,7 +5,7 @@ The Pokémon Tracker is a super customizable group of GUIs that display recent p
 
 ***
 
-## Main Config
+# Main Config
 The main config includes most data on the main GUI and some other options, gone over below.
 | Option | Description |
 |-|-|
@@ -15,10 +15,10 @@ The main config includes most data on the main GUI and some other options, gone 
 | `main-gui` | The static information for the main GUI, explained [here](#main-gui-config). |
 | `status-replacers` | Explained [here](#status-replacers). |
 
-### Main GUI Config
+## Main GUI Config
 
 
-### Status Replacers
+## Status Replacers
 Status replacers are text in which replace on the pokémon item(s) based on the status of the pokémon. Status replacers are allowed anywhere text can be inputted on a pokémon item. There are 4 tracker statuses, which are the state the tracked pokémon is in. These 4 statuses are "alive", "caught", "defeated", and "despawned". Infinite status replacers are allowed. To use a status replacer, put the status replacer key inside curly braces where you would like the text, like so: "{status-replacer}".
 
 ***
