@@ -120,4 +120,3 @@ Items that support placeholders may use any placeholders from broadcasts [here](
 | `{time-formatted}` | Displays the last time the pokémon's status updated with smart formatting, like "3 days, 4 hours, and 32 seconds". |
 
 ***
-**This wiki is in progress, it may not have everything you're looking for.**
