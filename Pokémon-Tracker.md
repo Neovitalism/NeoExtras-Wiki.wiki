@@ -88,8 +88,36 @@ Each base key in each tracker config should be a spec. Available specs are the s
 |-|-|
 | `name` | The name of the tracker, used for save data and the `/recentspawns` command. |
 | `amount-to-track` | The amount of pokémon to track and save. |
-| `cover-items` | The items this tracker displays in the main GUI. These items parse placeholders as the latest tracked pokémon, using the same placeholder as broadcasts, found [here](). With each cover item, 3 options are present.  |
- 
+| `cover-items` | The items this tracker displays in the main GUI. These items parse [placeholders](#item-placeholders) as the latest tracked pokémon of the spec. If there is no last pokémon, NeoExtras creates a dummy MissingNo to fill in the place. With each cover item, 3 options are present: `clickable`, which determines whether or not clicking the item brings the player to the specific tracker GUI, `item`, which is the [item](#item-config) that is displayed in the main GUI, and `slots` which determine what slots in the main GUI to show the item. Removing this section means the tracker is not visible from the main GUI. |
+| `recent-spawns-gui` | The config for the GUI this tracker is linked to. This GUI is shown when a player clicks on a `clickable` item, or runs the command `/recentspawns [trackerName]`. More information on the `recent-spawns-gui` config can be found below. |
+
+## Recent Spawns GUI Config
+| Option | Description |
+|-|-|
+| `gui-title` | The title of the GUI. |
+| `gui-size` | The size of the GUI. Must be a multiple of 9, no higher than 54. |
+| `baseline-items` | Baseline items are [item configs](#item-config) that can be used among different items. These exist so you don't have to fill a file with the same configuration over and over again. You can create infinite baseline items. |
+| `items` | The [items](#item-config) displayed in this tracker GUI, explained better below. |
+
+### Tracker Items
+Tracker items are a little bit different than items in the main GUI. If an item has a `pokemon-link`, it will parse [placeholders](#placeholders). Options for tracker items are found below.
+| Option | Description |
+|-|-|
+| `baseline-item` | The baseline item used for this item. |
+| `item` | The [item config](#item-config) for this item if no `baseline-item` is found. |
+| `pokemon-link` | The number pokémon in `amount-to-track` that this item will parse placeholders as. Multiple items can have the same `pokemon-link`. |
+| `slots` | A list of slots in which this item will appear in the tracker GUI. |
+| `is-back-button` | Whether or not clicking this item will take you back to the main GUI. |
+
+### Item Placeholders
+Items that support placeholders may use any placeholders from broadcasts [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts#placeholders), and a couple extra time placeholders, found below.
+| Placeholder | Description |
+|-|-|
+| `{time}` | Displays the last time the pokémon's status updated in `HH:MM:SS` format. |
+| `{time-minutes}` | Displays the last time the pokémon's status updated in `MM:SS` format. |
+| `{time-minutes-only}` | Displays the last time the pokémon's status updated in `MM` format.  |
+| `{time-seconds}` | Displays the last time the pokémon's status updated in `SS` format.  |
+| `{time-formatted}` | Displays the last time the pokémon's status updated with smart formatting, like "3 days, 4 hours, and 32 seconds". |
 
 ***
 **This wiki is in progress, it may not have everything you're looking for.**
