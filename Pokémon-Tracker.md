@@ -97,7 +97,7 @@ Each base key in each tracker config should be a spec. Available specs are the s
 | `gui-title` | The title of the GUI. |
 | `gui-size` | The size of the GUI. Must be a multiple of 9, no higher than 54. |
 | `baseline-items` | Baseline items are [item configs](#item-config) that can be used among different items. These exist so you don't have to fill a file with the same configuration over and over again. You can create infinite baseline items. |
-| `items` | The [items](#item-config) displayed in this tracker GUI, explained better below. |
+| `items` | The items displayed in this tracker GUI, explained better below. |
 
 ### Tracker Items
 Tracker items are a little bit different than items in the main GUI. If an item has a `pokemon-link`, it will parse [placeholders](#placeholders). Options for tracker items are found below.
