@@ -1,7 +1,7 @@
 ***
 
 # Overview
-The Pokémon Tracker is a super customizable group of GUIs that display recent pokémon that match specific specs. Trackers are split into multiple configs, with the main config being `pixelmon-tracker.yml`, and each tracker being defined in their own file in the trackers folder. To maximize performance, all GUIs are static (everybody views the same GUI, meaning it's not repeated per-player - kinda like everybody opening the same chest) and updated off of the main thread. All GUIs update in real time, every second, showing off the exact moment a pokémon was updated. The main GUI can be seen by running `/recentspawns` with no arguments. Specific recentspawns GUIs may be opened using `/recentspawns <tracker>`. For permission nodes to use the command, see [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions).
+The Pokémon Tracker is a super customizable group of GUIs that display recent pokémon that match specific specs. Trackers are split into multiple configs, with the main config being `pixelmon-tracker.yml`, and each tracker being defined in their own file in the trackers folder. To maximize performance, all GUIs are static (everybody views the same GUI, meaning it's not repeated per-player - kinda like everybody opening the same chest) and updated off of the main thread. All GUIs update in real time, every second, showing off the exact moment a pokémon was updated. The main GUI can be seen by running `/recentspawns` with no arguments. Specific recentspawns GUIs may be opened using `/recentspawns <tracker>`. For permission nodes to use the command, see [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions). Pokémon matching multiple specs will be displayed in all matching specs.
 
 ***
 
@@ -16,11 +16,74 @@ The main config includes most data on the main GUI and some other options, gone 
 | `status-replacers` | Explained [here](#status-replacers). |
 
 ## Main GUI Config
+| Option | Description |
+|-|-|
+| `gui-title` | The title of the GUI. |
+| `gui-size` | The size of the GUI. Must be a multiple of 9, no higher than 54. |
+| `static-items` | The items that are always the same in the main GUI. These items will never update. To see how to declare an item, see [here](#item-config). |
 
+### Item Config
+This is how items should be defined. Each item should have it's own unique key. See below for the options available on items, and examples from the default main GUI.
+| Option | Description |
+|-|-|
+| `material` | The material of the item. |
+| `name` | The name of the item. |
+| `lore` | The lore on the item. |
+| `nbt` | The NBT on the item. Each key is the NBT to be set, and the value is what the NBT key is set to. |
+
+**Examples (from the default config)**
+```yaml
+  static-items:
+    gui-title:
+      item:
+        material: "PIXELMON_UI_ELEMENT"
+        name: ""
+        nbt:
+          UIText: "&8&lSpawn Tracker"
+          UITextScale: 30
+          UITextJustification: 0
+          UIXOffset: 10.5
+          UIYOffset: -9
+      slots:
+        - 5
+    gui-background:
+      item:
+        material: "PIXELMON_UI_ELEMENT"
+        name: "&f"
+        nbt:
+          UIImageScaleX: 10.125
+          UIImageScaleY: 3.5
+          UIImage: "pixelmon:textures/gui/uielements/gui_outer.png"
+          UIXOffset: -10
+          UIYOffset: -3.5
+      slots:
+        - 1
+    tracker-circles:
+      item:
+        material: "PIXELMON_UI_ELEMENT"
+        name: "&f"
+        nbt:
+          UIImageScaleX: 2
+          UIImageScaleY: 2
+          UIImage: "pixelmon:textures/gui/uielements/tile_0348.png"
+          UIXOffset: 9.125
+          UIYOffset: -9
+      slots:
+        - 10
+        - 13
+        - 16
+```
 
 ## Status Replacers
 Status replacers are text in which replace on the pokémon item(s) based on the status of the pokémon. Status replacers are allowed anywhere text can be inputted on a pokémon item. There are 4 tracker statuses, which are the state the tracked pokémon is in. These 4 statuses are "alive", "caught", "defeated", and "despawned". Infinite status replacers are allowed. To use a status replacer, put the status replacer key inside curly braces where you would like the text, like so: "{status-replacer}".
 
 ***
 
+# Tracker Configs
+Tracker configs are what create individual trackers. Multiple trackers can be in the same file, and tracker files can be in infinite folders, as long as it's in the `/trackers/` folder. There are 4 trackers by default, "shiny", "legendary", "ultrabeast", and "hiddenability". "hiddenability" is not visible through the main GUI by default. The config is explained below.
+
+## Config Setup
+Each base key in each tracker config should be a spec. Available specs are the same as broadcasts, found [here]().
+
+***
 **This wiki is in progress, it may not have everything you're looking for.**
