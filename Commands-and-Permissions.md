@@ -16,6 +16,7 @@
 | `pokepastegive` | `neoextras.pokepastegive` | A command used to give a player all pokémon from a pokepaste. | `/pokepastegive [player] [pokepaste]` |
 | `recentspawns` | `neoextras.recentspawns` | The command to open the main [Pokémon Tracker](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Pokémon-Tracker) GUI. | `/recentspawns` |
 | `recentspawns` | `neoextras.recentspawns.specific` | The command to open a specific [Pokémon Tracker](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Pokémon-Tracker) GUI. | `/recentspawns [trackerID]` |
+| `removeband` | `neoextras.removeband` | A command to forcefully remove a mega or dynamax band from a player. | `/removeband [band] [player]` |
 | `testbroadcast` | `neoextras.testbroadcast` | The command used to test a [Broadcast](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts) by looking at the pokémon you'd like to test. The type argument can be `spawning`, `catching`, `defeating`, `despawning`, or `hatching`. | `/testbroadcast [type]` |
 | `togglebattles` | `neoextras.togglebattles` | A command to allow players to toggle whether or not they can be battled. | `/togglebattles` |
 
