@@ -65,6 +65,7 @@ Each blacklisted sprite is defined by a key (must be different from other keys),
 | `form` | The form of the blacklisted sprite. Only including this will blacklist all sprites of this form. |
 | `palette` | The palette of the blacklisted sprite. Only including this will blacklist all sprites of this palette. |
 | `gender` | The gender of the blacklisted sprite. Only including this will blacklist all sprites of the specified gender. Accepts "male", "female", "none", or "genderless". |
+| `extra-nbt` | Extra NBT that could be on the sprite. |
 
 **Examples**
 ```yaml
@@ -78,6 +79,10 @@ Each blacklisted sprite is defined by a key (must be different from other keys),
       gender: "female"
     Example3:
       species: "797"
+    Example4:
+      extra-nbt:
+        this-key: "this-value"
+        that-key: "that-value"
 ```
 
 ***
