@@ -151,6 +151,8 @@ Each UUID key under `uuids` is a UUID Config. Each UUID should be owned by an en
 ## Battle Toggler
 Battle Toggler is a command that toggles whether or not you are accepting battles from other players, to prevent the battle screen from opening up. To toggle your battle status, the command `/togglebattles` should be used. Only the lang is in this file. See [here](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-And-Permissions) to see the permission to use the command.
 
+***
+
 ## Dex OT Requirement
 Dex OT Requirement is a feature that disables players from being able to dex pokémon that do not have their OT. To enable/disable, set `dex-requires-ot` to `true` or `false` respectively.
 ***
