@@ -29,6 +29,6 @@
 |-|-|
 | `neoextras.broadcasts.adminmessage` | The permission to allow a player to see the `admin-message` on a [Broadcast](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts). |
 | `neoextras.sprite.override` | The permission to allow a player to ignore the [Sprite Blacklist](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features#Sprite-Blacklist). |
-| `neoextras.dexotreq.bypass` | "The permission to bypass the [OT requirement to dex]() a pokemon." |
+| `neoextras.dexotreq.bypass` | "The permission to bypass the [OT requirement to dex](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features#dex-ot-requirement) a pokemon." |
 
 ***
