@@ -81,8 +81,8 @@ Each blacklisted sprite is defined by a key (must be different from other keys),
       species: "797"
     Example4:
       extra-nbt:
-        this-key: "this-value"
-        that-key: "that-value"
+        - "some-key:some-value" # To check for a specific value
+        - "some-other-key" # To check for the key in general
 ```
 
 ***
