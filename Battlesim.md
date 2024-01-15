@@ -37,6 +37,7 @@ All rules are available in both Trainer and Wild virtual battles.
 | `level-cap` | The highest level allowed in the battle. | Any number between 1 and 100. | 100 |
 | `raise-to-cap` | Whether or not pokémon not at the level cap will be brought to it. | true, false | false |
 | `full-heal` | Whether or not the player's party will be healed before the battle begins. | true, false | false |
+| `min-pokemon-allowed` | The minimum of pokémon allowed in the player's party to be eligible to battle. If the battle-type requires more pokemon than this value, this value will be altered to match the battle-type requirement. | Any number between 1 and 6. | 1 |
 | `max-pokemon-allowed` | The maximum of pokémon allowed in the player's party to be eligible to battle. | Any number between 1 and 6. | 6 |
 | `battle-type` | The battle type of the virtual battle. | "single", "double", "horde", "raid", "rotation", "triple" | "single" |
 | `special-evolution` | The evolution item(s) usable in the virtual battle. | "none", "mega", "dynamax", "both" | "none" |
