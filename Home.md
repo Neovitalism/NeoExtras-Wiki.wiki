@@ -20,6 +20,6 @@ All features are broken down on their respective page, found below or in the sid
 * [Time Input](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Time-Input)
 
 ## Supported Platforms
-* Arclight 1.16.5, Pixelmon 9.1.9+, Java 8+
-* Arclight 1.20.2, Pixelmon 9.2.5+, Java 17+
-* Mohist 1.20.2, Pixelmon 9.2.5+, Java 17+
+* Arclight 1.16.5, Pixelmon 9.1.10+, Java 8+
+* Arclight 1.20.2, Pixelmon 9.2.6+, Java 17+
+* Mohist 1.20.2, Pixelmon 9.2.6+, Java 17+
