@@ -52,24 +52,45 @@ Player boosts are not capped by config, but instead capped via the meta permissi
 The placeholders added by nearly every booster if PlaceholderAPI is installed. These placeholders can also be found in tab-complete when typing `/papi parse me %neoextras_booster_` in-game. Boosters may add extra placeholders, found in their respective booster category. [booster] is the ID of the booster.
 
 ### Player Placeholders
-| Placeholder | Description | Requires Player |
-|-|-|-|
-| `%neoextras_booster_[booster]_player_temp%` | The player's active temporary boost. | yes |
-| `%neoextras_booster_[booster]_player_temp_percent%` | The player's active temporary boost, as a percent. | yes |
-| `%neoextras_booster_[booster]_player_perm%` | The player's permanent boost. | yes |
-| `%neoextras_booster_[booster]_player_perm_percent%` | The player's permanent boost, as a percent. | yes |
-| `%neoextras_booster_[booster]_player_total%` | The player's temporary and permanent boost together. | yes |
-| `%neoextras_booster_[booster]_player_total_percent%` | The player's temporary and permanent boost together, as a percent. | yes |
-| `%neoextras_booster_[booster]_player_multiplier%` | The player's total calculated boost from global, worldly, and player boosts. | yes |
-| `%neoextras_booster_[booster]_player_multiplier_percent%` | The player's total calculated boost from global, worldly, and player boosts, as a percent. | yes |
-| `%neoextras_booster_[booster]_player_has_temp%` | Whether or not the player's current temporary boost is equal to 1 in true/false notation. | yes |
-| `%neoextras_booster_[booster]_player_has_perm%` | Whether or not the player's current permanent boost is equal to 1 in true/false notation. | yes |
-| `%neoextras_booster_[booster]_player_max_temp%` | The maximum boost the player can have, determined by their meta permission. | yes |
-| `%neoextras_booster_[booster]_player_time_left%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | yes |
-| `%neoextras_booster_[booster]_player_time_left_minutes%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | yes |
-| `%neoextras_booster_[booster]_player_time_left_minutes_only%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". | yes |
-| `%neoextras_booster_[booster]_player_time_left_seconds%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | yes |
-| `%neoextras_booster_[booster]_player_time_left_formatted%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | yes |
+All player boosters require the player to be online to parse.
+
+| Placeholder | Description |
+|-|-|
+| `%neoextras_booster_[booster]_player_temp%` | The player's active temporary boost. |
+| `%neoextras_booster_[booster]_player_temp_percent%` | The player's active temporary boost, as a percent. |
+| `%neoextras_booster_[booster]_player_perm%` | The player's permanent boost. |
+| `%neoextras_booster_[booster]_player_perm_percent%` | The player's permanent boost, as a percent. |
+| `%neoextras_booster_[booster]_player_total%` | The player's temporary and permanent boost together. |
+| `%neoextras_booster_[booster]_player_total_percent%` | The player's temporary and permanent boost together, as a percent. |
+| `%neoextras_booster_[booster]_player_multiplier%` | The player's total calculated boost from global, worldly, and player boosts. |
+| `%neoextras_booster_[booster]_player_multiplier_percent%` | The player's total calculated boost from global, worldly, and player boosts, as a percent. |
+| `%neoextras_booster_[booster]_player_has_temp%` | Whether or not the player's current temporary boost is equal to 1 in true/false notation. |
+| `%neoextras_booster_[booster]_player_has_perm%` | Whether or not the player's current permanent boost is equal to 1 in true/false notation. |
+| `%neoextras_booster_[booster]_player_max_temp%` | The maximum boost the player can have, determined by their meta permission. |
+| `%neoextras_booster_[booster]_player_time_left%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". |
+| `%neoextras_booster_[booster]_player_time_left_minutes%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". |
+| `%neoextras_booster_[booster]_player_time_left_minutes_only%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_player_time_left_seconds%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_player_time_left_formatted%` | The time left on the player's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". |
+
+**Queue Placeholders**  
+All placeholders below are for queue stack types only, and will return "No Queue." if the booster specified is not configured to be a queue stack type.
+
+| Placeholder | Description |
+|-|-|
+| `%neoextras_booster_[booster]_player_queue_count%` | The amount of boosts queued for player. |
+| `%neoextras_booster_[booster]_player_queue_next%` | The value of the player's next queued booster. Returns "*" if there are no boosts queued. |
+| `%neoextras_booster_[booster]_player_queue_next_percent%` | The value of the player's next queued booster, as a percent. Returns "*" if there are no boosts queued. |
+| `%neoextras_booster_[booster]_player_queue_next_time%` | The time left on the player's next queued booster, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". |
+| `%neoextras_booster_[booster]_player_queue_next_time_minutes%` | The time left on the player's next queued booster, as MM:SS. If no boost is active, this returns "\*\*:\*\*". |
+| `%neoextras_booster_[booster]_player_queue_next_time_minutes_only%` | The time left on the player's next queued booster, as MM. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_player_queue_next_time_seconds%` | The time left on the player's next queued booster, as SS. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_player_queue_next_time_formatted%` | The time left on the player's next queued booster, with smart formatting. If no boost is active, this returns "0 seconds". |
+| `%neoextras_booster_[booster]_player_queue_time%` | The total time of all of the player's queued boosts, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". |
+| `%neoextras_booster_[booster]_player_queue_time_minutes%` | The total time of all of the player's queued boosts, as MM:SS. If no boost is active, this returns "\*\*:\*\*". |
+| `%neoextras_booster_[booster]_player_queue_time_minutes_only%` | The total time of all of the player's queued boosts, as MM. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_player_queue_time_seconds%` | The total time of all of the player's queued boosts, as SS. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_player_queue_time_formatted%` | The total time of all of the player's queued boosts, with smart formatting. If no boost is active, this returns "0 seconds". |
 
 ### World Placeholders
 World placeholders are also typically added by every booster, and are generated for every world. [world] is the name of the world you'd like to parse as.
@@ -104,19 +125,71 @@ World placeholders are also typically added by every booster, and are generated 
 | `%neoextras_booster_[booster]_world_[world]_time_left_seconds%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | no |
 | `%neoextras_booster_[booster]_world_[world]_time_left_formatted%` | The time left on the target world's most recent temporary booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | no |
 
-### Global Placeholders
+**Queue Placeholders**  
+All placeholders below are for queue stack types only, and will return "No Queue." if the booster specified is not configured to be a queue stack type.
+
 | Placeholder | Description | Requires Player |
 |-|-|-|
-| `%neoextras_booster_[booster]_global_temp%` | The active global boost. | no |
-| `%neoextras_booster_[booster]_global_temp_percent%` | The active global boost, as a percent. | no |
-| `%neoextras_booster_[booster]_global_has_temp%` | Whether or not the current global boost is equal to 1 in true/false notation. | no |
-| `%neoextras_booster_[booster]_global_max_temp%` | The value of maximum-global-boost from the config. | no |
-| `%neoextras_booster_[booster]_global_time_left%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | no |
-| `%neoextras_booster_[booster]_global_time_left_minutes%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | no |
-| `%neoextras_booster_[booster]_global_time_left_minutes_only%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". | no |
-| `%neoextras_booster_[booster]_global_time_left_seconds%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". | no |
-| `%neoextras_booster_[booster]_global_time_left_formatted%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". | no |
+| `%neoextras_booster_[booster]_world_queue_count%` | The amount of boosts queued for the world that the player is in. | yes |
+| `%neoextras_booster_[booster]_world_queue_next%` | The value of the world that the player is in's next queued booster. Returns "*" if there are no boosts queued. | yes |
+| `%neoextras_booster_[booster]_world_queue_next_percent%` | The value of the world that the player is in's next queued booster, as a percent. Returns "*" if there are no boosts queued. | yes |
+| `%neoextras_booster_[booster]_world_queue_next_time%` | The time left on the world that the player is in's next queued booster, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_next_time_minutes%` | The time left on the world that the player is in's next queued booster, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_next_time_minutes_only%` | The time left on the world that the player is in's next queued booster, as MM. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_next_time_seconds%` | The time left on the world that the player is in's next queued booster, as SS. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_next_time_formatted%` | The time left on the world that the player is in's next queued booster, with smart formatting. If no boost is active, this returns "0 seconds". | yes |
+| `%neoextras_booster_[booster]_world_queue_time%` | The total time of all of the world that the player is in's queued boosts, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_time_minutes%` | The total time of all of the world that the player is in's queued boosts, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_time_minutes_only%` | The total time of all of the world that the player is in's queued boosts, as MM. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_time_seconds%` | The total time of all of the world that the player is in's queued boosts, as SS. If no boost is active, this returns "\*\*". | yes |
+| `%neoextras_booster_[booster]_world_queue_time_formatted%` | The total time of all of the world that the player is in's queued boosts, with smart formatting. If no boost is active, this returns "0 seconds". | yes |
+| `%neoextras_booster_[booster]_world_[world]_queue_count%` | The amount of boosts queued for the target world. | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next%` | The value of the target world's next queued booster. Returns "*" if there are no boosts queued. | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next_percent%` | The value of the target world's next queued booster, as a percent. Returns "*" if there are no boosts queued. | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next_time%` | The time left on the target world's next queued booster, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next_time_minutes%` | The time left on the target world's next queued booster, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next_time_minutes_only%` | The time left on the target world's next queued booster, as MM. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next_time_seconds%` | The time left on the target world's next queued booster, as SS. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_next_time_formatted%` | The time left on the target world's next queued booster, with smart formatting. If no boost is active, this returns "0 seconds". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_time%` | The total time of all of the target world's queued boosts, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_time_minutes%` | The total time of all of the target world's queued boosts, as MM:SS. If no boost is active, this returns "\*\*:\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_time_minutes_only%` | The total time of all of the target world's queued boosts, as MM. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_time_seconds%` | The total time of all of the target world's queued boosts, as SS. If no boost is active, this returns "\*\*". | no |
+| `%neoextras_booster_[booster]_world_[world]_queue_time_formatted%` | The total time of all of the target world's queued boosts, with smart formatting. If no boost is active, this returns "0 seconds". | no |
 
+### Global Placeholders
+All global placeholders do not require an online player to parse.
+| Placeholder | Description |
+|-|-|
+| `%neoextras_booster_[booster]_global_temp%` | The active global boost. |
+| `%neoextras_booster_[booster]_global_temp_percent%` | The active global boost, as a percent. |
+| `%neoextras_booster_[booster]_global_has_temp%` | Whether or not the current global boost is equal to 1 in true/false notation. |
+| `%neoextras_booster_[booster]_global_max_temp%` | The value of maximum-global-boost from the config. |
+| `%neoextras_booster_[booster]_global_time_left%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". |
+| `%neoextras_booster_[booster]_global_time_left_minutes%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM:SS. If no boost is active, this returns "\*\*:\*\*". |
+| `%neoextras_booster_[booster]_global_time_left_minutes_only%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as MM. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_global_time_left_seconds%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, as SS. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_global_time_left_formatted%` | The time left on the most recent global booster, except in stack types "ADD-BOOSTER" and "MULTIPLY-BOOSTER"; in which the booster with the lowest time is gotten, with smart formatting. If no boost is active, this returns "0 seconds". |
+
+
+**Queue Placeholders**  
+All placeholders below are for queue stack types only, and will return "No Queue." if the booster specified is not configured to be a queue stack type.
+
+| Placeholder | Description |
+|-|-|
+| `%neoextras_booster_[booster]_global_queue_count%` | The amount of global boosts queued. |
+| `%neoextras_booster_[booster]_global_queue_next%` | The value of the next queued global booster. Returns "*" if there are no boosts queued. |
+| `%neoextras_booster_[booster]_global_queue_next_percent%` | The value of the next queued global booster, as a percent. Returns "*" if there are no boosts queued. |
+| `%neoextras_booster_[booster]_global_queue_next_time%` | The time left on the next queued global booster, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". |
+| `%neoextras_booster_[booster]_global_queue_next_time_minutes%` | The time left on the next queued global booster, as MM:SS. If no boost is active, this returns "\*\*:\*\*". |
+| `%neoextras_booster_[booster]_global_queue_next_time_minutes_only%` | The time left on the next queued global booster, as MM. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_global_queue_next_time_seconds%` | The time left on the next queued global booster, as SS. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_global_queue_next_time_formatted%` | The time left on the next queued global booster, with smart formatting. If no boost is active, this returns "0 seconds". |
+| `%neoextras_booster_[booster]_global_queue_time%` | The total time of all of the queued global boosts, as HH:MM:SS. If no boost is active, this returns "\*\*:\*\*:\*\*". |
+| `%neoextras_booster_[booster]_global_queue_time_minutes%` | The total time of all of the queued global boosts, as MM:SS. If no boost is active, this returns "\*\*:\*\*". |
+| `%neoextras_booster_[booster]_global_queue_time_minutes_only%` | The total time of all of the queued global boosts, as MM. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_global_queue_time_seconds%` | The total time of all of the queued global boosts, as SS. If no boost is active, this returns "\*\*". |
+| `%neoextras_booster_[booster]_global_queue_time_formatted%` | The total time of all of the queued global boosts, with smart formatting. If no boost is active, this returns "0 seconds". |
 ***
 
 # Default Boosters
