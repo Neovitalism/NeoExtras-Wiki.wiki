@@ -76,6 +76,7 @@ Placeholders are available for use in most events. If a placeholder only support
 | `{x}` `{y}` `{z}` | The corresponding coordinate to the pokémon's location. Only works in spawning events. |
 | `{biome}` | The name of the biome the pokémon is in. Only works in spawning events. |
 | `{world}` | The name of the world the pokémon is in. Only works in spawning events. |
+| `{entity-uuid}` | The pokémon entity's UUID. Only works in spawning events. |
 
 ### Discord Placeholders
 These are placeholders specific to discord messages. These will not work in-game.
