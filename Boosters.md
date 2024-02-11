@@ -155,6 +155,9 @@ The egg steps booster completely changes how Pixelmon calculates egg steps for t
 | `%neoextras_booster_eggsteps_player_ability_boost%` | The value of the player's ability boost. Returns "1" if the player has no Pokémon in their party with a boosted ability. | true |
 | `%neoextras_booster_eggsteps_player_ability_boost_percent%` | The value of the player's ability boost, as a percent. Returns "0" if the player has no Pokémon in their party with a boosted ability. | true |
 | `%neoextras_booster_eggsteps_player_has_ability%` | Whether or not the player has a Pokémon with a boosted ability in their party, in true/false notation. | true |
+| `%neoextras_booster_eggsteps_player_boosted_ability%` | The name of the first ability triggering the ability boost in the player's party. Returns "None" if one does not exist. | true |
+| `%neoextras_booster_eggsteps_player_boosted_ability_pokemon%` | The species name of the first Pokémon triggering the ability boost in the player's party. Returns "None" if one does not exist. | true |
+| `%neoextras_booster_eggsteps_player_boosted_ability_pokemon_nickname%` | The nickname of the first Pokémon triggering the ability boost in the player's party. Returns "None" if one does not exist. | true |
 
 ### Experience Booster
 ID: `experience`
