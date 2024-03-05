@@ -142,6 +142,7 @@ Rejection messages are all found in the `/NeoExtras/lang/battlesim-lang.yml` fil
 | `species-clause` | The player's party does not satisfy the `species-clause` clause. |
 | `sand-stream-clause` | The player's party does not satisfy the `sand-stream-clause` clause. |
 | `shadow-tag-clause` | The player's party does not satisfy the `shadow-tag-clause` clause. |
+| `sky-battle` | The player's party does not satisfy the `sky-battle` clause. |
 | `smash-pass-clause` | The player's party does not satisfy the `smash-pass-clause` clause. |
 | `snow-warning-clause` | The player's party does not satisfy the `snow-warning-clause` clause. |
 | `soul-dew-clause` | The player's party does not satisfy the `soul-dew-clause` clause. |
