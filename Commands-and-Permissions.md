@@ -31,4 +31,9 @@
 | `neoextras.sprite.override` | The permission to allow a player to ignore the [Sprite Blacklist](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features#Sprite-Blacklist). |
 | `neoextras.dexotreq.bypass` | The permission to bypass the [OT requirement to dex](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features#dex-ot-requirement) a pokemon. |
 
+## Meta Permissions
+| Permission | Description |
+|-|-|
+| `neoextras.booster.[booster]` | Applies a permanent booster to the player or group. Player meta permissions take priority over group meta permissions. | 
+
 ***
