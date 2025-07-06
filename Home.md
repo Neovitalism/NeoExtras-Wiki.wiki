@@ -8,9 +8,6 @@ All features are broken down on their respective page, found below or in the sid
 * [Broadcasts](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Broadcasts) (Since 2.0.0!)
 * [Miscellaneous Features](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Miscellaneous-Features) (Since 2.0.0!)
 * [Pokémon Tracker](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Pokémon-Tracker) (Since 2.0.0!)
-* ~~[Spec Protect](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Spec-Protect)~~ Planned, not yet added!
-* ~~[Shrine Fee](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Shrine-Fee)~~ Planned, not yet added!
-* ~~[Texture Spawning](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Texture-Spawning)~~ Planned, not yet added!
 
 ## Extra Bits
 * [Commands and Permissions](https://github.com/Neovitalism/NeoExtras-Wiki/wiki/Commands-and-Permissions)
